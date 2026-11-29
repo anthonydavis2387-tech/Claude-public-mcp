@@ -1,0 +1,54 @@
+{
+  "push_headlines": [
+    "Spain's snap election hands the right a majority: the People's Party and Vox near 184 of 350 seats, ending Sánchez's eight years in power.",
+    "OPEC+ holds output targets steady for Q1 2027 after Iraq and Kazakhstan disputed the capacity review.",
+    "Asia ended last week on a surge: the Kospi +4.30% to 4,916, the CSI 300 +4.20% and the Hang Seng +2.10% after Beijing pledged market support."
+  ],
+  "on_notice": [
+    "Spanish bonds and banks open Monday after a right-wing majority; coalition talks between Feijóo and Abascal set the tone for Vox's first national role.",
+    "Oil reacts to the OPEC+ hold on Monday, with the Brent contract expiring November 30 and Houthi attack claims still in the background.",
+    "China's State Council pledged to expand the 'national team' and long-term funds in stocks; watch whether Monday's Asia session holds Friday's chip and tech rally."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo and Seoul closed November's last full week with big gains; Monday's session is just starting.",
+      "detail": "On Friday the Nikkei 225 +2.10% to 58,711, though it was still about -9.00% for the month as of November 27. The Kospi +4.30% to 4,916 on the AI and chip rebound.",
+      "sources": [
+        {"name": "Peter's Asian Business & Finance Briefing", "url": "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-6ed"}
+      ]
+    },
+    "china": {
+      "headline": "Chinese stocks surged Friday after the State Council promised to support the market.",
+      "detail": "The Hang Seng +2.10% to 22,695 and the CSI 300 +4.20% to 4,063; the Hang Seng Tech index +6.50% and the STAR 50 +15.00%. The State Council pledged a bigger role for the 'national team' and Central Huijin, and the securities regulator promised to speed up stabilising policies. No Shanghai Composite close was found.",
+      "sources": [
+        {"name": "Peter's Asian Business & Finance Briefing", "url": "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-6ed"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks posted their best week since mid-May; Spain votes the right into power.",
+      "detail": "On Friday the STOXX 600 +1.08% to 643.84 and the FTSE 100 +0.80% to 10,698, led by tech and miners; Rheinmetall +3.30% and Antofagasta +4.40%. In Sunday's Spanish election the People's Party took about 132 seats and Vox about 52, for 184 of 350 with roughly 99% counted, on turnout near 79%.",
+      "sources": [
+        {"name": "Irish Times", "url": "https://www.irishtimes.com/business/2026/11/27/european-shares-log-strong-weekly-gains-as-markets-await-spanish-election/"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-close-up-11-as-chipmakers-and-miners-extend-rebound/"},
+        {"name": "Latin Times", "url": "https://www.latintimes.com/pp-vox-provisional-majority-spain-election-601981"},
+        {"name": "Spain in English", "url": "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil's Ibovespa held its big Thursday gain as the real strengthened on the Trabuco pick.",
+      "detail": "The Ibovespa -0.13% to 176,573 on Friday as exporters Petrobras and Vale fell, after Thursday's +6.07% jump. The real strengthened to R$5.56 per dollar as investors welcomed Bradesco chairman Luiz Carlos Trabuco as the next finance minister.",
+      "sources": [
+        {"name": "The Rio Times", "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-friday-november-27-2026/"}
+      ]
+    },
+    "mideast": {
+      "headline": "OPEC+ kept Q1 2027 targets unchanged as a capacity dispute delays new quotas.",
+      "detail": "The group held output flat after Iraq and Kazakhstan challenged their capacity assessments; the review runs to the end of March with a final vote set for June 6, 2027. Gulf exports remain disrupted by the US-Iran war. Ahead of the meeting the oil fund USO -1.52% to $137.77 on Friday; no confirmed Brent settlement was found.",
+      "sources": [
+        {"name": "Investing.com (Reuters)", "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"},
+        {"name": "The National", "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"},
+        {"name": "The Rio Times", "url": "https://www.riotimesonline.com/oil-markets-latam-friday-november-27-2026/"}
+      ]
+    }
+  }
+}
