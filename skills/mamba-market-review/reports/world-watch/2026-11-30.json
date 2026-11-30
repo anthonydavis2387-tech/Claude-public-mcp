@@ -1,0 +1,56 @@
+{
+  "push_headlines": [
+    "Seoul led a strong Asia session: the Kospi +6.21% to 5,221.17 as Korea expanded its market stabilization fund; the Nikkei 225 +2.32% to 60,070.75.",
+    "Europe ended flat after Spain's right-wing win: the STOXX 600 +0.01% to 643.92 and the IBEX 35 +0.04%, giving back an early jump.",
+    "Oil edged up after OPEC+ delayed its 2027 output decision: Brent $96.22 (+0.82%) and WTI $83.91 (+1.00%) early in the session."
+  ],
+  "on_notice": [
+    "Oil ends a steep losing month as the January Brent contract expires today; OPEC+ left policy unchanged and pushed 2027 quotas to later.",
+    "Saudi-led strikes on Houthi targets in Yemen on Sunday keep a Middle East risk premium in crude overnight.",
+    "Watch whether Tuesday's Asia session holds Korea's fund-backed rally, with the Kospi now above 5,200."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Korea and Japan led a broad rally on Monday.",
+      "detail": "The Kospi +6.21% to 5,221.17 after financial authorities and major institutions agreed to expand the stock market stabilization fund. The Nikkei 225 +2.32% to 60,070.75, and Taiwan's benchmark +4.61% on the chip rebound.",
+      "sources": [
+        {"name": "CNBC", "url": "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html"},
+        {"name": "TokenPost", "url": "https://www.tokenpost.com/news/investing/65036"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong added modestly to Friday's policy-driven surge.",
+      "detail": "The Hang Seng +0.78% on Monday, a calmer follow-through after Friday's rally on Beijing's market-support pledge. No Shanghai Composite or CSI 300 close was found.",
+      "sources": [
+        {"name": "CNBC", "url": "https://cnbc.com/2026/11/29/stock-market-today-live-updates.html"},
+        {"name": "TokenPost", "url": "https://www.tokenpost.com/news/investing/65036"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks finished flat as Spain's early election rally faded.",
+      "detail": "The STOXX 600 +0.01% to 643.92. Spain's IBEX 35 +0.04% to 19,394.10 after trading more than 1.5% higher earlier, as banks welcomed the prospect of lower taxes under a conservative-led government; Sánchez conceded defeat. The DAX -0.27% to 25,373.68 and the CAC 40 -0.07% to 8,150.11, with energy and basic resources leading.",
+      "sources": [
+        {"name": "World Today Journal", "url": "https://world-today-journal.com/european-stocks-flat-after-spain-right-wing-win-energy-resources-up/"},
+        {"name": "MarketScreener", "url": "https://www.marketscreener.com/news/european-stocks-close-mostly-lower-in-monday-trading-investors-monitor-potential-change-in-spain-s-ce7851ded18df02d"}
+      ]
+    },
+    "latam": {
+      "headline": "No Monday close for Brazil was found; Friday's levels are the latest.",
+      "detail": "The Rio Times' Monday brief still carries Friday's close: the Ibovespa -0.13% to 176,573 and the dollar near R$5.56, after Thursday's +6.07% jump on Luiz Carlos Trabuco's pick as finance minister.",
+      "sources": [
+        {"name": "The Rio Times", "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-monday-november-30-2026/"},
+        {"name": "The Rio Times", "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-friday-november-27-2026/"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil firmed after OPEC+ kept policy unchanged and delayed 2027 targets.",
+      "detail": "Brent $96.22 (+0.82%) and WTI $83.91 (+1.00%) in early trade, though both were set for their first monthly decline since June. January Brent expires today and trades well above February. Saudi-led strikes on Houthi targets in Yemen on Sunday lent support.",
+      "sources": [
+        {"name": "Arbiterz", "url": "https://arbiterz.com/oil-prices-today-brent-climbs-to-96-22-per-barrel"},
+        {"name": "Invezz", "url": "https://invezz.com/ie/news/2026/11/30/oil-price-today-brent-rises-as-opec-delays-2027-output-decision/"},
+        {"name": "FXStreet", "url": "https://www.fxstreet.com/news/wti-recovers-above-8350-amid-middle-east-tensions-opec-delays-2027-production-decision-202611300617"},
+        {"name": "Pragativadi", "url": "https://pragativadi.com/oil-prices-rise-on-monday-but-remain-set-for-20-monthly-fall-as-opec-delays-2027-production-decisions-amid-global-supply-surplus-fears/"}
+      ]
+    }
+  }
+}
