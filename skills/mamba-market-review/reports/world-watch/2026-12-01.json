@@ -1,0 +1,55 @@
+{
+  "push_headlines": [
+    "Hormuz tanker attacks lifted crude: WTI $85.90 (+4.12%), with February Brent trading as high as $94.33.",
+    "Europe closed higher: the DAX +0.80% to 25,577.81, the FTSE 100 +0.93% and Italy's FTSE MIB +1.44% above 50,000.",
+    "Brazil slid on fiscal worries: the Ibovespa -2.08% to 174,631.18 and the dollar near R$5.58."
+  ],
+  "on_notice": [
+    "Strait of Hormuz: reported tanker explosions and attacks on Saudi Aramco facilities keep a risk premium in crude overnight.",
+    "The dollar index touched 104.52 pts after strong US JOLTS and ISM data, with USD/JPY reported above 160; watch for Japanese intervention talk in Asia.",
+    "OPEC+ reports conflict on whether first-quarter 2027 output is frozen or quotas are still unresolved; watch for a clarifying statement."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Korea and Japan opened December higher on renewed AI optimism.",
+      "detail": "The Kospi +1.21% to 5,284.58, extending Monday's fund-backed rally, with SK Hynix and Samsung Electronics leading. The Nikkei 225 +0.47% to 60,355.85 and the Topix +0.68% to 3,905.01; Australia's ASX 200 +0.78% to 8,998.2.",
+      "sources": [
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"},
+        {"name": "Saxo", "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026"}
+      ]
+    },
+    "china": {
+      "headline": "Chinese stocks lagged the region on Tuesday.",
+      "detail": "The CSI 300 -0.78% to 4,082.27, and the Hang Seng was -0.44% in its last hour of trade. No Shanghai Composite close was found.",
+      "sources": [
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks closed higher, led by Italy, oil and miners.",
+      "detail": "The DAX +0.80% to 25,577.81, the CAC 40 +0.80% to 8,215.21 and the FTSE 100 +0.93% to 10,794.66. Italy's FTSE MIB +1.44% to 50,003.21, topping 50,000. Eurozone November inflation came in below expectations at 3.7% year on year.",
+      "sources": [
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-close-08-higher-as-italys-ftse-mib-tops-50000/"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/307389223"},
+        {"name": "Newsquawk via StockNow", "url": "https://stocknow.ai/en/breaking-news/gqsf5l0gnzkjtcmkcnjph6p5/newsquawk-european-market-wrap-1st-december-2026"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazilian stocks fell sharply on fiscal concerns.",
+      "detail": "The Ibovespa -2.08% to 174,631.18 as investors watched fiscal measures, and the dollar rose to about R$5.58.",
+      "sources": [
+        {"name": "Bora Investir (B3)", "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-208-de-olho-em-medidas-fiscais-dolar-vai-a-r-558/"},
+        {"name": "O Imparcial", "url": "https://oimparcial.com.br/economia/2026/12/dolar-fecha-em-alta-e-ibovespa-registra-queda-de-mais-de-2/"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil jumped on Strait of Hormuz attacks.",
+      "detail": "WTI crude $85.90 (+4.12%) after reported tanker explosions in the Strait of Hormuz and attacks on Saudi Aramco facilities. February Brent traded between $90.45 and $94.33. OPEC+ reports conflict over whether first-quarter 2027 output was frozen.",
+      "sources": [
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-close-08-higher-as-italys-ftse-mib-tops-50000/"},
+        {"name": "Newsquawk via StockNow", "url": "https://stocknow.ai/en/breaking-news/gqsf5l0gnzkjtcmkcnjph6p5/newsquawk-european-market-wrap-1st-december-2026"},
+        {"name": "FinanceFeeds", "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/"}
+      ]
+    }
+  }
+}
