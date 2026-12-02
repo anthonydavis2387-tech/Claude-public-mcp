@@ -1,0 +1,52 @@
+{
+  "push_headlines": [
+    "Europe rallied: the FTSE 100 +1.29% to a record 10,924.10, the DAX +1.00% and the CAC 40 +1.72%.",
+    "Brazil's GDP shrank 0.4% in Q3; the Ibovespa -1.15% to 172,625.31.",
+    "Berkshire Hathaway announced Warren Buffett's death at 96; Hormuz tanker mines kept Brent near $96.33."
+  ],
+  "on_notice": [
+    "Strait of Hormuz: Iran's Revolutionary Guards navy said three tankers hit mines leaving the strait, keeping a risk premium in crude overnight.",
+    "The dollar is holding near a 20-month high and markets price a Fed hike on December 9; watch Asian currencies and yen intervention talk.",
+    "Berkshire Hathaway (BRK.B) is in focus after Berkshire announced Warren Buffett's death; watch for leadership and buyback statements."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Chipmakers led Japan and Korea higher on Wednesday.",
+      "detail": "Saxo reported the Nikkei 225 up about half a percent and the Kospi up nearly one percent as the chip rally extended. Exact closing levels were not available in today's searches.",
+      "sources": [
+        {"name": "Saxo", "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong and mainland stocks lagged as investors waited for stimulus.",
+      "detail": "Saxo reported the Hang Seng lower by close to one percent, with Chinese equities lagging the region while investors awaited further government stimulus. No Shanghai Composite or CSI 300 close was found.",
+      "sources": [
+        {"name": "Saxo", "url": "https://home.saxo/en-sg/content/articles/macro/market-quick-take---chipmakers-extend-the-rally-as-tanker-attacks-lift-oil---2-december-2026-02122026"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks closed sharply higher, and the FTSE 100 set a record close.",
+      "detail": "The STOXX 600 +1.19% to 656.51, the DAX +1.00% to 25,815.47, the CAC 40 +1.72% to 8,359.09 and the FTSE 100 +1.29% to a record 10,924.10. Italy's FTSE MIB +0.98% to 50,428.15. The STOXX 600 oil and gas index +1.91% led, while housebuilders fell after a Berkeley Group profit warning.",
+      "sources": [
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/"},
+        {"name": "Brit Brief", "url": "https://britbrief.co.uk/business/markets/ftse-100-record-close-as-european-stocks-surge.html"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazilian stocks fell after a weak GDP report.",
+      "detail": "The Ibovespa -1.15% to 172,625.31 after IBGE reported the economy shrank 0.4% in the third quarter, the first contraction since 2021. Magazine Luiza (MGLU3) -11.13% to R$10.70 and banks weighed, while Embraer (EMBR3) +3.47% to R$110.39.",
+      "sources": [
+        {"name": "Brasil 61", "url": "https://brasil61.com/n/ibovespa-cai-1-15-e-fecha-aos-172-6-mil-pontos-apos-retracao-do-pib-brasileiro-bras2617558"},
+        {"name": "ADVFN", "url": "https://br.advfn.com/jornal/2026/12/fechamento-b3-ibovespa-brasil-hoje-quarta-2"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil extended gains after tankers hit mines near Hormuz.",
+      "detail": "Brent crude $96.33 (+1.61%) and WTI crude $87.62 (+1.40%) in morning trade, after Iran's Revolutionary Guards navy said three oil tankers hit mines while trying to leave the Strait of Hormuz. Later in the session WTI was quoted at $87.96 (+1.79%).",
+      "sources": [
+        {"name": "TipRanks", "url": "https://www.tipranks.com/news/stock-market-today-dec-2-wall-street-weighs-warren-buffetts-passing-and-rising-oil-prices"},
+        {"name": "Xenos Finance", "url": "https://xenosfinance.com/market-brief/2026-12-02"}
+      ]
+    }
+  }
+}
