@@ -1,0 +1,55 @@
+{
+  "push_headlines": [
+    "Chips lifted Asia: the Kospi +3.17% to 5,518.27 and the Nikkei 225 +1.61%, while the Hang Seng -1.31%.",
+    "Brazil's fiscal worries deepened: the Ibovespa -1.11% to 170,703.08 and the dollar +1.77% to R$5.6864.",
+    "Iran claimed more tanker mine strikes near Hormuz; Brent eased to $94.68 (-0.68%) after a $4 jump."
+  ],
+  "on_notice": [
+    "US jobs report Friday: Europe and Asia traded cautiously ahead of non-farm payrolls, with a Fed decision due December 9.",
+    "Strait of Hormuz: Iran's Revolutionary Guards claimed more tankers struck mines, which the US disputed; any confirmed hit could lift crude overnight.",
+    "Yen intervention risk is rising in the Asia session, per investingLive; watch the yen and the Nikkei at the open."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Chipmakers lifted Japan and Korea again on Thursday.",
+      "detail": "The Kospi +3.17% to 5,518.27 on SK hynix and Samsung gains, the Nikkei 225 +1.61% and Australia's ASX 200 +1.37%. Traders also watched for possible yen intervention ahead of the US jobs report.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1010106-asian-markets-close-mixed-nikkei-225-1-61-hang-seng-1-31-shanghai-composite-0-3-kospi"},
+        {"name": "investingLive", "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong fell while Shanghai edged up.",
+      "detail": "The Hang Seng -1.31% and the Shanghai Composite +0.30%, as Chinese bourses lagged the chip-led gains elsewhere in the region.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1010106-asian-markets-close-mixed-nikkei-225-1-61-hang-seng-1-31-shanghai-composite-0-3-kospi"},
+        {"name": "Business Upturn", "url": "https://businessupturn.com/asia/east-asia/east-asia-markets-roundup-nikkei-and-kospi-lead-gains-as-chinese-bourses-slip"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks finished a choppy day roughly flat.",
+      "detail": "The STOXX 600 closed at 656.76 as defence and AI names offset a slide in banks. The FTSE 100 +0.02% to 10,926.52, the Euro Stoxx 50 +0.17% to 6,221.01 and Italy's FTSE MIB -0.66%. Investors waited on Jensen Huang's Senate testimony and Friday's US payrolls.",
+      "sources": [
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/"},
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/europe-market-wrap-3-december-2026/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil fell for a third straight session on fiscal doubts.",
+      "detail": "The Ibovespa -1.11% to 170,703.08 after reports that President Lula blocked talks on capping health and education spending; the dollar +1.77% to R$5.6864. Banco do Brasil (BBAS3) -4.23% led the banks lower and Enjoei (ENJU3) -9.36%.",
+      "sources": [
+        {"name": "ADVFN", "url": "https://br.advfn.com/jornal/2026/12/mercados-brasil-fechamento-b3-ibovespa-hoje-qui"},
+        {"name": "O Reporter", "url": "https://oreporter.com/economia/dolar-sobe-56864-ibovespa-recua-3-dezembro-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil gave back a little after Wednesday's mine-strike jump.",
+      "detail": "Brent crude $94.68 (-0.68%) early Thursday, after both benchmarks rose more than $4 the previous session, and WTI crude $86.60 (-0.45%). Iran's Revolutionary Guards claimed more tankers hit mines in the Strait of Hormuz, while a 3.3 million-barrel US crude build capped gains.",
+      "sources": [
+        {"name": "Archynewsy", "url": "https://www.archynewsy.com/brent-crude-falls-0-68-to-94-68-as-traders-weigh-hormuz-attacks-u-s-inventories/"},
+        {"name": "PiQ Markets", "url": "https://piqmarkets.com/story/brent-crude-trades-at-94-72-as-hormuz-tanker-attacks-continue"},
+        {"name": "OilPrice.com", "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"}
+      ]
+    }
+  }
+}
