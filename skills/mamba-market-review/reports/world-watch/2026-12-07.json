@@ -1,0 +1,54 @@
+{
+  "push_headlines": [
+    "Oil slid again: Brent settled at $89.89 (-1.90%) and WTI at $81.59 (-1.88%) as surplus talk outweighed Gulf tanker attacks.",
+    "Asia extended Friday's losses: the Nikkei 225 -0.54% to 59,623.36 and the Kospi -0.34% to 5,223.94.",
+    "Brazil's fiscal package landed on the banks: the Ibovespa -0.83% to 168,866.78, a fifth straight loss."
+  ],
+  "on_notice": [
+    "Fed decision week: US stocks fell Monday (the Nasdaq Composite -1.49%), and Asia reopens tonight on rate and AI worries.",
+    "Revised euro zone GDP figures are due, with the STOXX 600 -0.25% on Monday after tech and industrial selling.",
+    "Oil sits near its lows of the month; Saxo's Ole Hansen expects a range-bound December despite Middle East tanker attacks."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asia-Pacific closed lower Monday, extending Friday's AI selloff.",
+      "detail": "The Nikkei 225 -0.54% to 59,623.36 and the Topix -0.60% to 3,892.88. The Kospi -0.34% to 5,223.94 and the small-cap Kosdaq -0.58% to 707.27.",
+      "sources": [
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong steadied after four losing sessions; Shanghai slipped.",
+      "detail": "The Hang Seng +0.36% to 22,351.86 and the Shanghai Composite -0.50% to 3,600.62 on Monday, per the Edge Consultancy index table (another snapshot showed different figures, so treat these as approximate).",
+      "sources": [
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/europe-market-wrap-7-december-2026/"}
+      ]
+    },
+    "europe": {
+      "headline": "Europe closed lower as tech and industrials weighed; London set a record close.",
+      "detail": "The STOXX 600 -0.25% to 654.96 and the DAX -0.45%, the largest fall of nine indices tracked. The FTSE 100 edged up to a fresh all-time closing high. Wind power (Vestas), biotech and chipmakers led the losses ahead of revised euro zone GDP and the Fed.",
+      "sources": [
+        {"name": "El Fondo", "url": "https://www.el-fondo.com/en/news/stoxx-600-falls-025-as-tech-and-industrial-shares-drop"},
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/europe-market-wrap-7-december-2026/"},
+        {"name": "MLQ", "url": "https://mlq.ai/news/european-stocks-close-lower-as-vestas-sinks-18-and-chipmakers-fall/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil fell a fifth straight session after the fiscal package raised taxes on banks.",
+      "detail": "The Ibovespa -0.83% to 168,866.78 as banks sold off and futures rates rose; Magazine Luiza led the losses while Petrobras limited the decline. The dollar -0.35% to R$5.683.",
+      "sources": [
+        {"name": "Jovem Pan", "url": "https://jovempan.com.br/economia/ibovespa-fecha-07-12-2026/"},
+        {"name": "ADVFN", "url": "https://br.advfn.com/jornal/2026/12/mercados-ibovespa-b3-brasil-fechamento-hoje-segunda-7"},
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-07-12-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil settled lower for a third session as surplus expectations outweighed Gulf tanker attacks.",
+      "detail": "Brent crude settled at $89.89 (-1.90%) and WTI crude at $81.59 (-1.88%) on Monday. Analysts see the market returning to surplus soon despite continuing attacks on tankers in the Middle East, and higher US inventories also weighed.",
+      "sources": [
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/307996841"},
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989"}
+      ]
+    }
+  }
+}
