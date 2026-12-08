@@ -1,0 +1,52 @@
+{
+  "push_headlines": [
+    "Asia rebounded: the Kospi +2.00% to 5,328.41 and the Nikkei 225 +0.65% back above 60,000 at 60,012.33.",
+    "Europe slipped a third session before the Fed: the STOXX 600 -0.30% to 653.23, the CAC 40 -0.40%.",
+    "Brazil fell a sixth straight day on fiscal doubts: the Ibovespa -0.68% to 167,726.17, the dollar +0.58% to R$5.7246."
+  ],
+  "on_notice": [
+    "The Fed's two-day meeting ends Wednesday; previews warn hawkish signals could revive recent volatility.",
+    "Brent dipped below $90.00 on Tuesday as the IEA sees a surplus and OPEC+ holds quotas into 2027; Hormuz shipping risk remains in the background.",
+    "Brazil has not had a winning session in December; watch the fiscal package and the real overnight."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea reversed a weak open to close higher as chip stocks drew buying.",
+      "detail": "The Nikkei 225 +0.65% to 60,012.33, reclaiming 60,000, and the Kospi +2.00% to 5,328.41 after opening lower at 5,113.64. SoftBank jumped after Monday's Nvidia slide. One outlet printed different figures, so treat these as the consensus closes.",
+      "sources": [
+        {"name": "MLQ", "url": "https://mlq.ai/news/softbank-jumps-75-as-nikkei-and-kospi-close-higher-after-nvidia-slide/"},
+        {"name": "TradingView", "url": "https://www.tradingview.com/news/binance_news:e009a4600094b:0-asia-market-close-kospi-rebounds-2-to-5-328-nikkei-ends-at-day-s-high-above-60-000/"}
+      ]
+    },
+    "china": {
+      "headline": "No usable Hong Kong or Shanghai close in tonight's searches.",
+      "detail": "The searches did not return a dated Hang Seng or Shanghai Composite close for Tuesday, so no figures are given here.",
+      "sources": []
+    },
+    "europe": {
+      "headline": "Europe gave up early gains to close lower for a third session as caution set in before the Fed.",
+      "detail": "The STOXX 600 -0.30% to 653.23, the DAX -0.20% to 25,758.99 and the CAC 40 -0.40% to 8,310.46. Thyssenkrupp fell after warning of negative free cash flow, and Vestas and RENK also slid.",
+      "sources": [
+        {"name": "QNC News", "url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/"},
+        {"name": "MarketScreener", "url": "https://www.marketscreener.com/news/european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls-ce7850dadd8ff120"},
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/europe-market-wrap-8-december-2026/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil fell a sixth straight session on doubts over the fiscal package.",
+      "detail": "The Ibovespa -0.68% to 167,726.17, its lowest close since November 25, with no winning session yet in December. Itau -1.63% and BTG Pactual -1.56%. The dollar +0.58% to R$5.7246.",
+      "sources": [
+        {"name": "Bom Dia Mercado", "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/fechamento-ibovespa-cai-pelo-sexto-pregao-seguido-com-risco-fiscal-dolar-sobe-a-r-572-2/"},
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje/ibovespa-dolar-pacote-fiscal"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil traded lower for a fourth session as surplus expectations outweighed Hormuz shipping risk.",
+      "detail": "Brent crude slipped below $90.00 on Tuesday for the first time in about two weeks, and WTI crude traded near $81.01, its lowest since November 25 (intraday quotes; no final settlement was found). The IEA sees a return to surplus, OPEC+ is holding quotas into 2027, and Saudi Aramco cut January prices for Asian buyers.",
+      "sources": [
+        {"name": "NarrowIT", "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08"},
+        {"name": "Morgan Downey", "url": "https://commoditynews.morgandowney.com/news/2026-12-08"}
+      ]
+    }
+  }
+}
