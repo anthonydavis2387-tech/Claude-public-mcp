@@ -1,0 +1,96 @@
+{
+  "push_headlines": [
+    "The Fed hiked 25 bp to 4.00%-4.25% in a 12-0 vote and projects two more hikes in 2027.",
+    "Asia slid before the Fed: the Nikkei 225 -1.10% to 59,354.99, the Kospi -1.27% to 5,260.88.",
+    "Europe and Brazil bounced: the STOXX 600 +0.40% to 656.02, the Ibovespa +0.23% to 168,112.33 as Copom held the Selic at 13.75%."
+  ],
+  "on_notice": [
+    "The Fed raised rates to 4.00%-4.25% and signaled two more hikes in 2027; watch how Asia digests the dot plot overnight.",
+    "Oil sits near $90.00 Brent as Hormuz tanker attacks offset rising US stockpiles and an expected global surplus.",
+    "Brazil's Copom held the Selic at 13.75% unanimously; watch the real after the Fed hike."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea gave back Tuesday's gains as chip stocks sold off ahead of the Fed.",
+      "detail": "The Nikkei 225 -1.10% to 59,354.99, back below 60,000 a day after reclaiming it, and the Kospi -1.27% to 5,260.88. Samsung Electronics and SK Hynix led the chip selling.",
+      "sources": [
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/09/nikkei-falls-to-59354-99-as-asian-markets-end-lower-on-chip-selling/"
+        },
+        {
+          "name": "Squawk News",
+          "url": "https://squawknews.com/news/1034495-asian-markets-close-nikkei-1-1-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+        }
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong eased with the region; Shanghai was little changed.",
+      "detail": "The Hang Seng -0.49% to 22,443.29. Shanghai closed slightly lower; no closing level was found in tonight's searches.",
+      "sources": [
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/09/nikkei-falls-to-59354-99-as-asian-markets-end-lower-on-chip-selling/"
+        },
+        {
+          "name": "Squawk News",
+          "url": "https://squawknews.com/news/1034495-asian-markets-close-nikkei-1-1-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "Europe snapped its losing streak on a defence rally, with the FTSE 100 at a record close.",
+      "detail": "The STOXX 600 +0.40% to 656.02, the DAX +0.84% and the CAC 40 +0.79%. The FTSE 100 +0.24% to a record closing high. Defence stocks +2.70% after Melrose received a take-private offer; semiconductors lagged.",
+      "sources": [
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/09/european-stocks-rise-as-stoxx-600-closes-at-656-02-ahead-of-fed-decision/"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627"
+        }
+      ]
+    },
+    "latam": {
+      "headline": "Brazil posted its first gain of December as Copom held the Selic at 13.75%.",
+      "detail": "The Ibovespa +0.23% to 168,112.33, ending six straight losing sessions. The dollar -0.70% to R$5.6843. Copom held the Selic unanimously for a second meeting.",
+      "sources": [
+        {
+          "name": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-alivio-fiscal-dolar-cai-5-68/"
+        },
+        {
+          "name": "Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-09-12-26-lils-davs/"
+        },
+        {
+          "name": "Itabira Online",
+          "url": "https://itabiraonline.com.br/2026/12/09/dolar-fecha-abaixo-de-r-570-ibovespa-registra-primeira-alta-de-dezembro-e-petroleo-recua/"
+        },
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        }
+      ]
+    },
+    "mideast": {
+      "headline": "Oil held near $90.00 Brent as Hormuz tanker attacks offset surplus worries.",
+      "detail": "Brent crude traded at $90.84 and WTI crude at $82.35 early Wednesday (intraday; no final settlement was found), after Tuesday's settles of Brent $90.75 (+0.96%) and WTI $82.29 (+0.86%). Reports of tankers hitting mines in the Strait of Hormuz support prices, while rising US stockpiles and OPEC+ holding quotas into 2027 weigh on them.",
+      "sources": [
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8201-and-brent-at-8970-mxgnsm2j"
+        },
+        {
+          "name": "piQ Markets",
+          "url": "https://piqmarkets.com/story/brent-crude-trades-at-90-89-as-hormuz-shipping-attacks-continue"
+        },
+        {
+          "name": "Discovery Alert",
+          "url": "https://discoveryalert.com/analysis/oil-prices-near-90-gulf-attacks-december-2026/"
+        }
+      ]
+    }
+  }
+}
