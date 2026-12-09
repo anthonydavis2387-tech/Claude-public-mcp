@@ -5,7 +5,7 @@ description: Runs the user's personal daily "Mamba Mentality" market study routi
 
 # Mamba Market Review
 
-Consolidates a personal daily market-study routine — four review sessions a day (all times Mountain) across futures, Bitcoin, the Dow 30, Nasdaq 100, the full S&P 500 (about 503 companies, its top 100 also tagged), a large-cap proxy, and three 20-name sector watchlists — into one briefing, so the user doesn't have to manually pull each name one at a time.
+Consolidates a personal daily market-study routine — four review sessions a day (all times Mountain) across futures, Bitcoin, the Dow 30, Nasdaq 100, S&P 500 Top 100, a large-cap proxy, and three 20-name sector watchlists — into one briefing, so the user doesn't have to manually pull each name one at a time.
 
 ## Step 1: Figure out which session this is
 
@@ -16,7 +16,7 @@ The routine has three daily checkpoints plus a Saturday weekly recap (the midnig
 | **Morning macro + Bitcoin update** | 8am MT | Weekdays (Mon-Fri) | Macro headlines, Bitcoin status/movement, and whatever futures FMP + WebSearch fallback cover — no stock scan |
 | **World Watch** | 5pm MT | Sun-Thu (skip Fri & Sat) | Phone reminder to review futures + a light international macro page. Follow `references/world-watch.md` only; skip Steps 2-7 below |
 | **STOP THE CAP (weekly recap)** | Sat 8:52am MT | Sat | Weekly recap page (headlines by day, sentiment, 5-day charts, sectors, movers, watchlist, next week's calendar) with an archive of past weeks. Follow `references/weekly-recap.md` only; skip Steps 2-7 below |
-| **Full study session** | 2pm MT (market close) | Weekdays (Mon-Fri) | Everything: all futures, Bitcoin, Dow 30, Nasdaq 100, the full S&P 500, the large-cap proxy, and the three 20-name sector baskets (about 534 names) |
+| **Full study session** | 2pm MT (market close) | Weekdays (Mon-Fri) | Everything: all futures, Bitcoin, Dow 30, Nasdaq 100, S&P 500 Top 100, the large-cap proxy, and the three 20-name sector baskets |
 
 If the user just says "run my market review" with no time context, default to the full study session — it's a superset and never wrong to over-deliver.
 
@@ -75,7 +75,7 @@ moves, brief context.)
 
 ## Stock Universe Scan
 (only for midnight / 2pm sessions — organize by list: Dow 30, Nasdaq 100,
-S&P 500, S&P 500 Top 100, large-cap proxy, Software/Cloud, Mega-Cap Leaders,
+S&P 500 Top 100, large-cap proxy, Software/Cloud, Mega-Cap Leaders,
 Semiconductor/AI. Note cross-listed names once, don't repeat full rows.)
 
 ## Roll-Up

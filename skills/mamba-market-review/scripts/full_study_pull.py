@@ -1,5 +1,5 @@
 """Full-study data pull + scoring. Usage: python3 full_study_pull.py PRIOR_SNAPSHOT.json OUT.json
-Builds the universe (Dow30, live Nasdaq100, the full live S&P 500 (all ~503 members, with its top 100 by market cap tagged too), US large-cap proxy of non-S&P names, 3 baskets), pulls FMP data,
+Builds the universe (Dow30, live Nasdaq100, live S&P500 top100, US large-cap proxy, 3 baskets), pulls FMP data,
 scores the 10 flags per reference docs. Moat/inst-own and TRAP data are merged afterwards."""
 import json, os, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -40,7 +40,7 @@ def main(prior,out):
     spq=bq(sp); sp100=[s for s,_ in sorted(((s,q.get('marketCap') or 0) for s,q in spq.items()),key=lambda x:-x[1])[:100]]
     scr=get('company-screener?exchange=NASDAQ,NYSE&country=US&isEtf=false&isFund=false&isActivelyTrading=true&marketCapMoreThan=20000000000&limit=400') or []
     scr.sort(key=lambda x:-(x.get('marketCap') or 0))
-    base=set(DOW)|set(nd)|set(sp)   # the proxy now adds only large caps outside the S&P 500
+    base=set(DOW)|set(nd)|set(sp100)
     bad=('%','notes','trust','preferred','depositary','capital obligations',' pfd','collateral',' tr mt',' mtg bond',' debenture')
     proxy=[];names={}
     for x in scr:
@@ -50,7 +50,7 @@ def main(prior,out):
         proxy.append(s); names[s]=x.get('sector')
         if len(proxy)==100: break
     lists={}
-    for nm,L in [('dow30',DOW),('nasdaq100',nd),('sp500',sp),('sp500_top100',sp100),('large_cap_proxy',proxy),('software_cloud',SW),('megacap_leaders',MEGA),('semiconductor_ai',SEMI)]:
+    for nm,L in [('dow30',DOW),('nasdaq100',nd),('sp500_top100',sp100),('large_cap_proxy',proxy),('software_cloud',SW),('megacap_leaders',MEGA),('semiconductor_ai',SEMI)]:
         for s in L: lists.setdefault(s,[]).append(nm)
     syms=sorted(lists)
     print('universe',len(syms),'nd',len(nd),flush=True)
