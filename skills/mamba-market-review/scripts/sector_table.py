@@ -26,14 +26,19 @@ def fmp(path, **kw):
         return json.loads(r.read())
 
 
-def fund_moves(day):
+def fund_moves(day, kept=None):
     out = {}
+    kept = kept or {}
     quotes = None
     for sector, f in SECTOR_FUNDS:
         h = fmp('historical-price-eod/light', symbol=f, to=day) or []
         h = sorted((x['date'], x['price']) for x in h if x.get('price'))
         if h and h[-1][0] == day and len(h) > 1:
             close, prev, src = h[-1][1], h[-2][1], 'FMP daily close'
+        elif kept.get(sector, {}).get('source') == 'FMP quote':
+            # close not posted yet and this run already captured the quote: keep it, so a second run (after the page
+            # build) does not pick up after-hours drift and disagree with the prose written from the first capture
+            out[sector] = kept[sector]; continue
         else:   # the day's close is not posted yet: use the live quote
             if quotes is None:
                 quotes = {q['symbol']: q for q in fmp('batch-quote', symbols=','.join(x for _, x in SECTOR_FUNDS))}
@@ -85,7 +90,7 @@ def build(snap, analyzer_url):
 
 def main(snap_path, page_path, out_path):
     snap = json.load(open(snap_path))
-    snap['sector_funds'] = fund_moves(snap['date'])
+    snap['sector_funds'] = fund_moves(snap['date'], snap.get('sector_funds'))
     raw = open(snap_path).read()
     json.dump(snap, open(snap_path, 'w'), indent=1 if raw.startswith('{\n') else None)
     url_p = os.path.join(HERE, '..', 'reports', '.analyzer-url.txt')
