@@ -1,0 +1,56 @@
+{
+  "push_headlines": [
+    "Wall Street sold off after the Fed hike and a 3.7% CPI print: the Dow -3.13% to 49,148.59, its worst day since Nov. 5.",
+    "Europe followed: the STOXX 600 -1.24% to 647.87, with the DAX and CAC 40 near -1.40%.",
+    "Brazil slid on fiscal worries: the Ibovespa -1.51% to 165,566.43 as the dollar climbed to R$5.78."
+  ],
+  "on_notice": [
+    "US stocks shed about 3% on Fed-hike and AI-spending fears; watch whether Asia extends the selling overnight after its own gains today.",
+    "Nvidia closed more than 5% lower after its delayed filing and a House export-control hearing; chip names in Korea and Taiwan are exposed.",
+    "Oil holds near $90.00 Brent as rising US inventories and the Fed hike offset Persian Gulf supply risk."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea bounced on chip strength before the US sell-off.",
+      "detail": "The Kospi +1.71% to 5,351.09, its best close since December 3, and the Nikkei 225 +0.77% to 59,814.04. SoftBank and chip stocks led after Broadcom's strong revenue outlook.",
+      "sources": [
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/asia-market-wrap-10-december-2026/"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/softbank-jumps-75-as-nikkei-and-kospi-close-higher-after-nvidia-slide/"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong was flat; Shanghai's close was not found tonight.",
+      "detail": "The Hang Seng -0.08% to 22,424.43. No Shanghai Composite closing level turned up in tonight's searches.",
+      "sources": [
+        {"name": "The Standard", "url": "https://thestandard.com.hk/finance/article/351006/HK-stock-market-closes-low-on-Thursday"},
+        {"name": "Edge Consultancy", "url": "https://edgeconsultancykw.com/asia-market-wrap-10-december-2026/"}
+      ]
+    },
+    "europe": {
+      "headline": "European shares slid after the Fed signaled more hikes and US inflation stayed sticky.",
+      "detail": "The STOXX 600 -1.24% to 647.87, the Euro STOXX 50 near -1.50%, and the DAX and CAC 40 each near -1.40%. Tech weighed, with SAP among the decliners as Wall Street selling deepened in the afternoon.",
+      "sources": [
+        {"name": "QNC News", "url": "https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/"},
+        {"name": "Business Recorder", "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil gave back Wednesday's gain on fiscal worries and global risk aversion.",
+      "detail": "The Ibovespa -1.51% to 165,566.43, back below 166,000. The dollar about +1.70% to R$5.78. The Selic stays at 13.75% after Copom's hold.",
+      "sources": [
+        {"name": "SBT News", "url": "https://sbtnews.sbt.com.br/noticia/economia/ibovespa-cai-1-51-e-dolar-dispara-a-r-5-78-com-pacote-fiscal"},
+        {"name": "Bom Dia Mercado", "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/fechamento-ibovespa-cai-15-e-fica-abaixo-dos-166-mil-pontos-com-aversao-global-ao-risco-de-olho-no-fiscal-dolar-sobe-a-r-578-2/"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil held near $90.00 Brent as inventories and the Fed hike offset Gulf supply risk.",
+      "detail": "Brent crude traded at $89.94 (+0.28%) and WTI crude at $82.20 midday Thursday (intraday; no final settlement was found), after Wednesday's Brent settle of $89.70. Rising US stockpiles feed surplus worries, while tensions in the Persian Gulf limit the downside.",
+      "sources": [
+        {"name": "Free Press Journal", "url": "https://www.freepressjournal.in/business/crude-oil-prices-hover-near-90-as-rising-us-inventories-fed-rate-hike-offset-persian-gulf-supply-risks"},
+        {"name": "OilPriceAPI", "url": "https://www.oilpriceapi.com/oil-prices-today"},
+        {"name": "CNBC (US close)", "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"}
+      ]
+    }
+  }
+}
