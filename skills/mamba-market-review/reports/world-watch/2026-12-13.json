@@ -1,0 +1,51 @@
+{
+  "push_headlines": [
+    "Asia was routed Friday: the Kospi -5.36% to 5,064.31 and the Nikkei 225 -3.76% to 57,564.61 on Fed and AI-funding fears.",
+    "Europe ended the week lower: the DAX -1.31% Friday and about -2.50% for the week.",
+    "Central-bank week ahead: the ECB is expected to hike Thursday; the BOJ, BoE, Norges Bank and Riksbank also meet."
+  ],
+  "on_notice": [
+    "Asia reopens tonight after Friday's chip-led rout; watch SK Hynix, Samsung and the Kospi for follow-through or a bounce.",
+    "The ECB is widely expected to hike for a third time this year on Thursday, and BOJ Gov. Ueda has said the bank will weigh a hike at its meeting.",
+    "Micron and Oracle report this week, a fresh test of the AI-spending worries behind last week's sell-off."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea sold off hard Friday on a hawkish Fed, firm US core CPI and AI-funding doubts.",
+      "detail": "The Kospi -5.36% to 5,064.31, led lower by SK Hynix and Samsung, and the Nikkei 225 -3.76% to 57,564.61. Sources differed on intraday versus final levels; these are the reported closes.",
+      "sources": [
+        {"name": "investingLive", "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"},
+        {"name": "TechFlow", "url": "https://www.techflowpost.com/en-US/newsletter/149375/japan-south-korea-stocks-drop-korean-market-down-5-sk-hynix-falls-8-1"},
+        {"name": "Armenpress", "url": "https://armenpress.am/en/article/1268123"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong slipped as China's economic work conference offered no new stimulus; Shanghai's close was not found.",
+      "detail": "The Hang Seng -0.88% to 22,227.41, with tech pressured by renewed AI-funding worries. The Central Economic Work Conference on December 9-10 did not signal fresh stimulus. No Shanghai Composite close turned up in tonight's searches.",
+      "sources": [
+        {"name": "Armenpress", "url": "https://armenpress.am/en/article/1268123"},
+        {"name": "Newsweek Japan (Reuters)", "url": "https://www.newsweekjapan.jp/articles/-/343013"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks closed lower across the board Friday, with the DAX leading the weekly declines.",
+      "detail": "The DAX -1.31%, the FTSE MIB -1.11% and the IBEX 35 -1.04%, while the Euro STOXX 50 -0.11% after Thursday's -1.44%. For the week the DAX about -2.50%, with the Euro STOXX 50 and IBEX 35 each down more than 2%. No STOXX 600 close was found tonight.",
+      "sources": [
+        {"name": "investingLive", "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil edged lower Friday on oil stocks and foreign outflows, with the week about -3%.",
+      "detail": "The Ibovespa -0.24% to 165,174.38, pressured by Petrobras and other oil names, and about -3% for the week. The dollar eased to R$5.75.",
+      "sources": [
+        {"name": "Bora Investir (B3)", "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-segue-exterior-e-fecha-semana-com-3-dolar-cai-a-r-575/"},
+        {"name": "Times Brasil (CNBC)", "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-com-pressao-das-petroleiras-e-perde-3-na-semana-dolar-recua-a-r-575/"}
+      ]
+    },
+    "mideast": {
+      "headline": "No usable oil or Middle East result for Friday's settlement turned up tonight.",
+      "detail": "Searches returned only older reports, so no Brent level is quoted here; see the WTI futures tile above for tonight's live price. Thursday's notes had Brent near $90.00 amid Persian Gulf supply risk.",
+      "sources": []
+    }
+  }
+}
