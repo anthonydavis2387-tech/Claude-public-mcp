@@ -1,0 +1,58 @@
+{
+  "push_headlines": [
+    "Asia bounced Monday after Friday's rout: the Nikkei 225 +1.94% to 58,683.56 as chipmakers rallied and the BOJ Tankan hit a 1991 high.",
+    "Europe was mixed ahead of the central-bank week: the DAX +0.36% to 25,407.84, the FTSE 100 -0.31% and the STOXX 600 -0.23%.",
+    "Brazil slid again: the Ibovespa -0.98% to 163,550, its ninth drop in ten December sessions, with Vale (VALE3) -4.33%."
+  ],
+  "on_notice": [
+    "Central-bank super week: the ECB is expected to hike Thursday, and the BOJ, BoE, Norges Bank and Riksbank also meet.",
+    "Oracle and Micron report this week, a fresh test of the AI-spending worries behind last week's chip sell-off.",
+    "Oil sits near its lowest since August after a more than 7% weekly drop; reports of Houthi attacks on Saudi targets and tanker fires keep Hormuz risk live."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea rebounded Monday as chipmakers recovered from Friday's AI-driven rout.",
+      "detail": "The Nikkei 225 +1.94% to 58,683.56, helped by a BOJ Tankan survey showing large-manufacturer confidence at its highest since 1991. The Kospi closed near 5,131, roughly +1.30% from Friday's 5,064.31 (sources ranged from about +1.30% to +1.80%), with SK Hynix leading.",
+      "sources": [
+        {"name": "Archyde", "url": "https://www.archyde.com/asian-markets-rise-led-by-japans-nikkei-225-up-2-15/"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/308618997"},
+        {"name": "Kaohoon International", "url": "https://www.kaohooninternational.com/markets/596412"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong edged up and Shanghai was nearly flat, with autos and power names firm.",
+      "detail": "The Hang Seng +0.47% to 22,332.37 from Friday's 22,227.41. The Shanghai Composite about +0.10%, up roughly 3 points to near 3,632.59, on turnover of RMB 714.433 billion, with auto, power and pork stocks stronger.",
+      "sources": [
+        {"name": "CP24 (AP)", "url": "https://www.cp24.com/news/money/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/308636532"},
+        {"name": "Cross Pacific Watchers", "url": "https://crosspacificwatchers.substack.com/p/everything-you-should-know-about-ff1"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks closed mixed in a tight range as investors waited on Thursday's ECB decision.",
+      "detail": "The DAX +0.36% to 25,407.84, the FTSE 100 -0.31% to 10,758, the CAC 40 -0.17% to 8,216 and the Euro STOXX 50 0.00% at 6,075; the pan-European STOXX 600 -0.23%. One wire report had the DAX +0.17%, but two sources gave the 25,407.84 close.",
+      "sources": [
+        {"name": "Newsquawk (via StockNow)", "url": "https://stocknow.ai/en/breaking-news/ockz4762tzw1kxp3fb7pq3bj/newsquawk-us-market-wrap-stocks-slide-and-treasuries-gain-amid-lingering-ai-conc"},
+        {"name": "Investing.com", "url": "https://uk.investing.com/news/stock-market-news/belgium-shares-lower-at-close-of-trade-bel-20-down-099-5035715"},
+        {"name": "RTTNews (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil fell for the ninth time in ten December sessions as iron ore dragged on Vale.",
+      "detail": "The Ibovespa -0.98% to 163,550, down about 8.30% since the end of November. Vale (VALE3) -4.33% on a third straight iron-ore decline, Hapvida (HAPV3) -8.91% and Casas Bahia (BHIA3) +6.67%. The dollar rose to about R$5.77.",
+      "sources": [
+        {"name": "Jovem Pan", "url": "https://jovempan.com.br/economia/ibovespa-fecha-14-12-2026/"},
+        {"name": "Suno", "url": "https://suno.com.br/noticias/ibovespa-hoje-14-dezembro-queda-vale"},
+        {"name": "Visno Invest", "url": "https://visnoinvest.com.br/news/17112/ibovespa-fecha-em-queda-de-097-14-12-hapv3-cai-89-bhia3-sobe-67"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil steadied near multi-month lows as Gulf supply risks resurfaced.",
+      "detail": "Brent crude $85.57 (+0.94%) and WTI crude $77.98 (+1.01%), after both benchmarks dropped more than 7% last week to their lowest since August. Reports of Houthi attacks on Saudi targets and Iranian reports of tankers set ablaze revived supply worries; OPEC reported lower Saudi output for November.",
+      "sources": [
+        {"name": "Arbiterz", "url": "https://arbiterz.com/oil-prices-today-brent-climbs-to-85-57-wti-rises-to-77-98"},
+        {"name": "Energy News", "url": "https://energynews.pro/en/brent-and-wti-settle-at-their-lowest-levels-since-summer"}
+      ]
+    }
+  }
+}
