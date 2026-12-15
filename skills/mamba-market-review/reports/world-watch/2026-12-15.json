@@ -1,0 +1,58 @@
+{
+  "push_headlines": [
+    "Asia gave back Monday's bounce on AI worries: the Kospi -2.36% to about 5,010.04 and the Nikkei 225 -0.83% to 58,198.21.",
+    "Europe slid to a three-week low before Thursday's ECB and BoE decisions: the STOXX 600 -1.06% to 635.33, with banks near -2.50%.",
+    "Oil hit four-month lows on surplus fears: Brent crude $83.17 (-1.90%) and WTI crude $76.08 (-1.86%)."
+  ],
+  "on_notice": [
+    "The ECB and Bank of England decide Thursday, with the BOJ, Norges Bank and Riksbank also meeting this week.",
+    "Oracle's earnings reaction and Micron's report keep the AI-spending debate behind Asia's chip sell-off in focus.",
+    "Oil sits at its lowest since early August even as Saudi output dropped in November and Houthi strike claims on Saudi targets stay unverified."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Japan and Korea reversed Monday's rebound as tech worries returned, with Korea hit hardest.",
+      "detail": "The Nikkei 225 -0.83% to 58,198.21. The Kospi closed near 5,010.04, about -2.36% from Monday's roughly 5,131 (reports gave -2.40%; one intraday report had it as low as 4,911.69), as concerns over data-centre financing costs hit chipmakers.",
+      "sources": [
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"},
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1062316-asian-markets-close-nikkei-0-8-hang-seng-0-9-shanghai-0-1-kospi-2-4"},
+        {"name": "France 24 (AFP)", "url": "https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong fell and Shanghai was nearly flat after weak November data.",
+      "detail": "The Hang Seng -0.92% to 22,126.36 from Monday's 22,332.37. The Shanghai Composite near 3,627.56, about -0.10% (sources ranged from slightly lower to slightly higher). November retail sales rose just 0.5% year on year against a 0.7% forecast, and fixed-asset investment for the first 11 months was -8.90%.",
+      "sources": [
+        {"name": "Gotrade", "url": "https://www.heygotrade.com/en/news/asian-markets-slip-china-retail-sales-g20/"},
+        {"name": "AOL (AP)", "url": "https://aol.com/articles/asian-stocks-drop-wall-street-045210000.html"},
+        {"name": "FinancialMarkets.com", "url": "https://www.financialmarkets.com/article/chinas-factories-kept-humming-in-november-its-shoppers-and-builders-did-not"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks closed at a three-week low on AI doubts and bank weakness ahead of Thursday's central-bank decisions.",
+      "detail": "The STOXX 600 -1.06% to 635.33 (one report had -1.16%), with bank shares near -2.50%. The DAX -0.77% to 25,163.53 (another report: -0.85% to 25,141). Reports on the FTSE 100 disagreed, from -0.65% to -1.42% (10,604).",
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/european-stocks-fall-multi-week-190342025.html"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/308834297"},
+        {"name": "US Muslims (wire)", "url": "https://www.usmuslims.com/european-stocks-close-lower-amid-ai-concerns-ahead-of-central-bank-decisions-387461h.htm"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil posted a fourth straight loss as iron ore sat at a four-year low.",
+      "detail": "The Ibovespa -0.66% to 162,465.66 (one report had -0.40% to 162,891). Vale (VALE3) -0.50%. The dollar was near R$5.77.",
+      "sources": [
+        {"name": "Diário do Sudoeste", "url": "https://diariodosudoeste.com.br/ibovespa-cai-066-e-fecha-aos-162-mil-dolar-em-r-577/"},
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-15-12-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil fell to four-month lows as surplus forecasts outweighed Gulf supply risks.",
+      "detail": "Brent crude $83.17 (-1.90%) and WTI crude $76.08 (-1.86%), their lowest closes since early August (single-source settlement). The IEA cut its 2027 surplus estimate to 2.5 million barrels a day from 3.8 million but still sees a glut; Saudi output dropped by more than 10% in November amid attacks on tankers around Hormuz.",
+      "sources": [
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/brent-settles-at-8317-and-wti-at-7608-four-month-lows-mxp7xtyw"},
+        {"name": "Invezz", "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"},
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html"}
+      ]
+    }
+  }
+}
