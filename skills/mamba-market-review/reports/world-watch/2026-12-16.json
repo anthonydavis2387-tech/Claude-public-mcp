@@ -1,0 +1,59 @@
+{
+  "push_headlines": [
+    "Europe fell for a fifth straight session before Thursday's expected ECB hike: the STOXX 600 -0.90% to 629.03 on soft euro zone PMI data.",
+    "Oil bounced off four-month lows on a surprise US stock draw: Brent crude $86.18 (+3.62%) and WTI crude $78.34 (+2.97%).",
+    "Asia was mixed: the Nikkei 225 -0.28% to 58,033.11 and the Kospi about +0.59% to 5,039.69, while the Hang Seng touched a one-year low."
+  ],
+  "on_notice": [
+    "The ECB is widely expected to hike by 25 basis points Thursday, and the Bank of England also decides, with the BOJ, Norges Bank and Riksbank meeting this week.",
+    "Traders are pricing more rate hikes on persistent US inflation, which has kept pressure on AI-linked tech stocks worldwide.",
+    "Oil's rebound rests on a single-source settlement and one inventory draw; the surplus outlook that drove it to four-month lows has not changed."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo slipped while Seoul recovered part of Tuesday's slide.",
+      "detail": "The Nikkei 225 -0.28% to 58,033.11, after being down as much as 1.3% intraday; a SoftBank jump of about 7% trimmed the loss. The Kospi closed at 5,039.69, about +0.59% from Tuesday. Australia's S&P/ASX 200 about -1.70% to 8,689.90.",
+      "sources": [
+        {"name": "CNBC", "url": "https://cnbc.com/2026/12/15/stock-market-today-live-updates.html"},
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1069527-asian-markets-close-nikkei-0-3-hang-seng-0-8-shanghai-0-2-kospi-0-6"},
+        {"name": "France 24 (AFP)", "url": "https://www.france24.com/en/live-news/20261216-asian-stocks-extend-selling-as-traders-eye-more-rate-hikes"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong hit a one-year low during the session; Shanghai edged lower.",
+      "detail": "The Hang Seng -0.78% to 21,953.04 in afternoon trading (another report had about 21,957). The Shanghai Composite -0.14% to 3,622.63.",
+      "sources": [
+        {"name": "Finexus", "url": "https://api.finexus.net/api/news/events/830996ab-d122-46bb-a8cb-52b767a990a3/html"},
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1069527-asian-markets-close-nikkei-0-3-hang-seng-0-8-shanghai-0-2-kospi-0-6"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks fell a fifth straight day to their lowest since November 26 as soft PMI data met rate-hike worries.",
+      "detail": "The STOXX 600 -0.90% to 629.03 (one report: -0.89%). Euro zone business activity grew at its slowest pace in six months in December, with France deepening its downturn and Germany losing momentum. The DAX, CAC 40 and FTSE 100 were between -0.50% and -0.70% intraday; final closes for those indexes were not confirmed.",
+      "sources": [
+        {"name": "Yahoo Finance (Reuters)", "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slide-soft-euro-180023438.html"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/308966469"},
+        {"name": "WHBL (Reuters)", "url": "https://whbl.com/2026/12/16/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil snapped a four-day losing streak, led by the banks.",
+      "detail": "The Ibovespa +0.70% to 163,610 (one report had +0.99% to 164,076). The dollar closed at R$5.7774 (+0.09%). The index is -8.26% for the month and +1.54% for the year.",
+      "sources": [
+        {"name": "Diário do Sudoeste", "url": "https://diariodosudoeste.com.br/ibovespa-sobe-070-e-encerra-serie-de-quedas-dolar-estavel/"},
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-alta-070-fecha-163-mil-pontos"},
+        {"name": "Floresta Notícias", "url": "https://www.florestanoticias.com/2026/12/16/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"},
+        {"name": "Dourados News", "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/16/dolar-fecha-a-r-577-de-olho-em-dados-economicos-ibovespa-avanca.html"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil rebounded from four-month lows after an unexpected US crude draw, with Middle East supply risks still in focus.",
+      "detail": "Brent crude $86.18 (+3.62%) and WTI crude $78.34 (+2.97%) at the settle (single source), up from Tuesday's $83.17 and $76.08. US crude stocks fell by 1.43 million barrels in the week ended December 11.",
+      "sources": [
+        {"name": "TokenPost", "url": "https://www.tokenpost.com/news/investing/76942"},
+        {"name": "EnergyNow", "url": "https://energynow.com/2026/12/oil-prices-rebound-from-four-month-lows-as-unexpected-u-s-crude-inventory-draw-offsets-oversupply-concerns/"},
+        {"name": "FinanceFeeds", "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"}
+      ]
+    }
+  }
+}
