@@ -1,0 +1,58 @@
+{
+  "push_headlines": [
+    "The ECB hiked a quarter point to 2.75%, its third hike of the year, and Europe snapped a five-day slide: the STOXX 600 +1.18% to 636.48.",
+    "Tokyo and Seoul ripped higher: the Nikkei 225 +2.98% to 59,765.96 and the Kospi +2.26% to 5,153.66, while the Hang Seng -0.38%.",
+    "Oil extended its rebound on Gulf tanker attacks: Brent crude near $88.68 and WTI crude near $81.04 intraday, after Wednesday's $86.18 and $78.34 settles."
+  ],
+  "on_notice": [
+    "The ECB raised its 2027 inflation projection with the hike, and the Bank of England held; the BOJ is still to decide this week.",
+    "Oil is trading on thin holiday liquidity after Gulf tanker attacks, so single headlines can move crude sharply overnight.",
+    "Brazil's real gained strongly as the dollar weakened worldwide; watch whether the risk-on tone carries into Asia's Friday open."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo and Seoul rallied hard after Wednesday's losses.",
+      "detail": "The Nikkei 225 +2.98% to 59,765.96 (another report had +2.99%). The Kospi +2.26% to 5,153.66.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1082476-asian-markets-close-nikkei-3-0-hang-seng-0-4-shanghai-0-2-kospi-2-3"},
+        {"name": "OKX Insight", "url": "https://www.okx.com/en-us/orbit/insight/95671947374272"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong and Shanghai lagged the regional rally.",
+      "detail": "The Hang Seng -0.38%; no closing level was confirmed. The Shanghai Composite about -0.2%, per a closing summary headline.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1082476-asian-markets-close-nikkei-3-0-hang-seng-0-4-shanghai-0-2-kospi-2-3"},
+        {"name": "OKX Insight", "url": "https://www.okx.com/en-us/orbit/insight/95671947374272"}
+      ]
+    },
+    "europe": {
+      "headline": "The ECB hiked to 2.75% and European stocks rebounded from a three-week low, led by tech and chipmakers.",
+      "detail": "The STOXX 600 +1.18% to 636.48 (another report had 636.55), up from 629.03 on Wednesday. The ECB raised its key rate by 0.25 percentage point to 2.75%, its third hike of the year, and lifted its 2027 inflation projection; the Bank of England held rates steady. Closes for the DAX, CAC 40 and FTSE 100 were not confirmed.",
+      "sources": [
+        {"name": "MLQ", "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"},
+        {"name": "Briev", "url": "https://briev.ai/story/european-markets-climb-over-1-as-ecb-lifts-rates-c04728d4"},
+        {"name": "Business Recorder (Reuters)", "url": "https://brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil gained a second straight day as the dollar fell sharply against the real.",
+      "detail": "The Ibovespa +0.87% to 165,026.19. The dollar closed at R$5.6781 (-1.72%) on global dollar weakness and stronger risk appetite. The index is still -8.26% for December.",
+      "sources": [
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-17-12-2026"},
+        {"name": "BPMoney", "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-087-fecha-165-mil-pontos-dolar-recua/"},
+        {"name": "Times Brasil", "url": "https://timesbrasil.com.br/investimentos/acoes/ibovespa-dolar-apetite-por-risco-17-dezembro/"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil kept climbing on Gulf tanker attacks and supply-logistics worries; Thursday settlements were not yet available.",
+      "detail": "Brent crude near $88.68 and WTI crude near $81.04 at 15:15 UTC (one tracker; Fortune had Brent at $89.36 early in the day), up from Wednesday's settles of $86.18 and $78.34. Holiday trading has thinned liquidity.",
+      "sources": [
+        {"name": "OilPriceAPI", "url": "https://www.oilpriceapi.com/oil-prices-today"},
+        {"name": "Fortune", "url": "https://fortune.com/article/price-of-oil-12-17-2026"},
+        {"name": "Investing.com", "url": "https://www.investing.com/analysis/oil-prices-rebound-as-gulf-supply-risks-challenge-the-2027-surplus-outlook-200693807"},
+        {"name": "FXEmpire", "url": "https://www.fxempire.com/forecasts/article/oil-price-forecast-brent-and-wti-rally-after-gulf-tanker-attacks-1653060"}
+      ]
+    }
+  }
+}
