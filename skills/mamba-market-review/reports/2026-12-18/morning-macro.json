@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-18",
+ "session": "morning-macro",
+ "generated_at": "2026-12-18T15:06:02Z",
+ "futures": [
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 44773.26,
+   "chg_pct": 0.01,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 44770.85,
+   "avg50": 61463.7,
+   "avg200": 69123.0,
+   "day_high": 45487.51,
+   "day_low": 43773.67,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": -3.0
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1462.76,
+   "chg_pct": 1.89,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1435.58,
+   "avg50": 1780.18,
+   "avg200": 2043.44,
+   "day_high": 1486,
+   "day_low": 1412.83,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": -1.74
+  }
+ ],
+ "bitcoin": {
+  "price": 44773.26,
+  "chg_pct": 0.01,
+  "prev_close": 44770.85,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 61463.7,
+  "avg200": 69123.0,
+  "day_low": 43773.67,
+  "day_high": 45487.51,
+  "move_7d_pct": -4.6,
+  "base_7d": "2026-12-11",
+  "move_30d_pct": -28.91,
+  "base_30d": "2026-11-18",
+  "move_90d_pct": -44.88,
+  "base_90d": "2026-09-19",
+  "quote_time": "2026-12-18T15:04:23.363093099Z",
+  "source": "coinbase"
+ },
+ "premarket_indications": [
+  {
+   "symbol": "YM",
+   "name": "Dow futures",
+   "chg_pct": -0.01,
+   "source": "websearch"
+  },
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures",
+   "chg_pct": -0.24,
+   "source": "websearch"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures",
+   "chg_pct": -0.47,
+   "source": "websearch"
+  }
+ ],
+ "unavailable": [
+  "ES",
+  "NQ",
+  "YM",
+  "RTY",
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "CL",
+  "BZ",
+  "NG",
+  "RB",
+  "HO",
+  "GC",
+  "SI",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "DX",
+  "VIX",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "vix_prior_close": 20.38,
+  "vix_prior_close_date": "2026-12-17",
+  "vix_source": "FRED VIXCLS",
+  "note": "8am MT Fri Dec 18. FMP returned 'Bandwidth Limit Reach' (HTTP 429) on every call, so no FMP futures quotes this morning. BTC/ETH from Coinbase public API; premarket index-futures moves from CoinCodex (YM -0.01%, ES -0.24%, NQ -0.47%) after Micron's guidance disappointed (MU about -7% premarket). Fed hiked 25bp last week; ECB +25bp to 2.75%, BoJ +25bp to 1.5%, BoE held at 4%. Watchlist sync: dashboard (v20) and Analyzer (v4) identical (19 on); no write needed.",
+  "sources": {
+   "futures": "https://coincodex.com/article/97174/stock-market-today-dow-sp-500-nasdaq-futures-fall-as-micron-earnings-knock-ai-trade-off-course",
+   "bitcoin": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+   "bitcoin_context": "https://fortune.com/article/price-of-bitcoin-12-16-2026/",
+   "vix": "https://fred.stlouisfed.org/series/VIXCLS"
+  }
+ }
+}
