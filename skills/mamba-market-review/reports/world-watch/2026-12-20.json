@@ -1,0 +1,53 @@
+{
+  "push_headlines": [
+    "The Bank of Japan hiked a quarter point to 1.50%, its highest since 1995, by a 7-2 vote; the new rate takes effect Monday.",
+    "Europe ended the week strong on Friday: the STOXX 600 +1.13% to 643.73 and the DAX +1.21% to 25,479.",
+    "Oil firmed into the weekend: Brent crude near $90.52 (+1.26%) and WTI crude near $81.26 (+0.52%) at Friday's 5 p.m. New York reference."
+  ],
+  "on_notice": [
+    "The BOJ's 1.50% rate takes effect Monday, and the yen was weak, above 161.00 per dollar during Governor Ueda's briefing, so watch USD/JPY and Tokyo at Monday's open.",
+    "Brent is back near $90 on Gulf supply risks, and holiday-thinned trading can exaggerate overnight moves in crude.",
+    "Christmas week liquidity is thin worldwide; Asia opens first, with the Nikkei reacting to the BOJ hike now in force."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo rose after the BOJ hiked to 1.50%, its third hike of 2026; confirmed Friday closing levels were not found.",
+      "detail": "Midday Friday, the Nikkei 225 was about +1.2% and the Kospi about +0.2%, with MSCI's broadest Asia-Pacific index about +0.6%, per Reuters; these are intraday figures, not closes. The BOJ voted 7-2 to raise its policy rate 0.25 percentage point to 1.50%, and Governor Ueda would not signal when the next hike comes.",
+      "sources": [
+        {"name": "TimesLIVE (Reuters)", "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"},
+        {"name": "Al Jazeera", "url": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"},
+        {"name": "InvestingLive", "url": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/"}
+      ]
+    },
+    "china": {
+      "headline": "No usable Friday result for the Hang Seng or the Shanghai Composite was found.",
+      "detail": "Searches returned no confirmed Friday levels or moves for Hong Kong or mainland China, so none are given here.",
+      "sources": []
+    },
+    "europe": {
+      "headline": "European stocks closed the week with broad gains, led by Germany.",
+      "detail": "The STOXX 600 +1.13% to 643.73, after Thursday's 636.55. The DAX +1.21% to 25,479, the Euro Stoxx 50 +1.12% to 6,119 and the FTSE 100 +0.84% to 10,685, per Newsquawk's closing headline. InvestingLive noted the week was mixed, with only two of the five major indices higher.",
+      "sources": [
+        {"name": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+        {"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50-112-at-6119-dax-40-121-at-25479-ftse-100-084-at-10685-cac-40-099-at-8154-ftse-mib-108-at-49774-ibex-35-088-at-19004-smi-097-at-14810"},
+        {"name": "InvestingLive", "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil's Ibovespa closed Friday about flat, holding near 165,000 but ending the week lower.",
+      "detail": "Times Brasil reported the index essentially unchanged Friday, holding the 165,000 level, after Thursday's +0.87%; an exact close was not confirmed. The index had fallen to 162,465 on Monday after a fourth straight loss.",
+      "sources": [
+        {"name": "Times Brasil", "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-fecha-estavel-e-sustenta-os-165-mil-pontos-mas-encerra-semana-no-negativo/"},
+        {"name": "Investalk (BB)", "url": "https://investalk.bb.com.br/noticias/mercado/mercado-agora-15-12-26"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil edged higher Friday as Gulf supply risks kept Brent near $90.",
+      "detail": "At the 5 p.m. New York reference, Brent crude near $90.52 (+1.26%) and WTI crude near $81.26 (+0.52%), a spread of about $9.26. Sources disagreed on exact settlements, so treat these as approximate.",
+      "sources": [
+        {"name": "MeltValue", "url": "https://meltvalue.com/oil-prices-on/2026-12-18"},
+        {"name": "Kalshi", "url": "https://kalshi.com/markets/kxbrentw/brent-crude-oil-price-on-dec-18-2026-at-5-00-pm-est/kxbrentw-26dec1817"}
+      ]
+    }
+  }
+}
