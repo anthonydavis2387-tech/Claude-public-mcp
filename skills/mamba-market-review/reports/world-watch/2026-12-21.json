@@ -1,0 +1,60 @@
+{
+  "push_headlines": [
+    "Asia closed higher Monday, led by tech: the Kospi +2.72%, the Nikkei 225 +1.58% and the Hang Seng near +0.9%.",
+    "Europe extended Friday's gains: the DAX +1.26% to about 25,786 and the STOXX 600 about +0.5% to near 647.",
+    "Brent crude settled at $90.61 (+0.66%) as Middle East attacks outweighed oversupply worries; Brazil's Ibovespa +1.41%."
+  ],
+  "on_notice": [
+    "Tanker attacks near the Strait of Hormuz and Houthi strikes on Saudi energy sites are keeping Brent above $90.00, so a new overnight headline could move crude quickly.",
+    "January WTI crude expired Monday at $81.94; February, now the front contract, settled at $81.64, so allow for the roll when comparing prices.",
+    "Holiday-thinned trading can exaggerate moves this week; Brazil's exchange is closed Thursday and Friday."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asia closed higher Monday as tech followed Wall Street's rally, with Seoul out in front.",
+      "detail": "The Kospi +2.72% to about 5,290 and the Nikkei 225 +1.58% to about 61,439, while Australia's ASX 200 +0.99%. India lagged, with the Nifty 50 about -0.6%. The Bank of Japan's 1.50% policy rate, its highest since 1995, took effect Monday.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1114921-asian-markets-close-higher-nikkei-225-1-58-hang-seng-0-89-shanghai-composite-0-12-kosp"},
+        {"name": "Canberra Times", "url": "https://www.canberratimes.com.au/story/9412744/asian-stocks-close-higher-on-rousing-us-rally/"},
+        {"name": "Kotak Neo", "url": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"}
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong gained on AI and internet names; Beijing left its lending rates unchanged for a 19th straight month.",
+      "detail": "The Hang Seng closed near 22,214, about +0.9%, and the Hang Seng Tech Index about +2.5%. The Shanghai Composite was little changed at about +0.12%. The one-year loan prime rate stays at 3.00% and the five-year at 3.50%.",
+      "sources": [
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/309354132"},
+        {"name": "PANews", "url": "https://panews.io/articles/01a297b9-3414-711a-bb3c-8e129b4dbf7a"},
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1114921-asian-markets-close-higher-nikkei-225-1-58-hang-seng-0-89-shanghai-composite-0-12-kosp"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/china-holds-loan-prime-rates-at-3-and-35-for-a-19th-straight-month/"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks opened the holiday-shortened week with more gains, again led by Germany.",
+      "detail": "The DAX +1.26% to about 25,786, the CAC 40 +0.82% to about 8,222 and the Euro Stoxx 50 +0.65%. The STOXX 600 was about +0.5% to near 647, with defense and auto shares among the movers. The FTSE 100 also rose, but sources disagreed on its close, from +0.53% to +0.64%.",
+      "sources": [
+        {"name": "Squawk News", "url": "https://squawknews.com/news/1122942-european-markets-close-higher-euro-stoxx-50-0-65-dax-1-26-cac-40-0-82-ftse-100-0-64"},
+        {"name": "Longbridge", "url": "https://longbridge.com/en/news/309406345"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/imperial-brands-sinks-46-after-rejecting-bid-as-dax-closes-up-13/"},
+        {"name": "InvestingLive", "url": "https://investinglive.com/stocks/european-stocks-extend-the-rally-to-start-the-holiday-shortened-week/"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil's Ibovespa rebounded in a broad advance, helped by stronger markets abroad.",
+      "detail": "The Ibovespa +1.41% to 167,388, with 67 of its 76 stocks higher. The dollar eased to about 5.65 reais. The index had ended last week at 165,061, a weekly move of -0.07%.",
+      "sources": [
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/"},
+        {"name": "BP Money", "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-141-fecha-167-mil-pontos-impulso-externo/"},
+        {"name": "Paranashop", "url": "https://www.paranashop.com.br/post/bolsa-da-semana-21-12-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil settled higher in choppy trading as Middle East attacks outweighed concerns about a 2027 surplus.",
+      "detail": "Brent crude settled at $90.61 (+0.66%) and expiring January WTI crude at $81.94 (+0.85%); the more active February WTI contract settled at $81.64. Southern Saudi Arabia has faced repeated Houthi missile and drone attacks, including on the Jazan refinery, and tankers have been attacked near the Strait of Hormuz.",
+      "sources": [
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/brent-settles-at-9061-and-wti-at-8194-on-middle-east-attacks-mxxsllq9"},
+        {"name": "BBC.bm", "url": "https://bbc.bm/oil-settles-higher-as-middle-east-attacks-outweigh-concerns-about-oversupply"}
+      ]
+    }
+  }
+}
