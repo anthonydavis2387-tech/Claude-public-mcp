@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-21",
+ "session": "morning-macro",
+ "generated_at": "2026-12-21T15:20:00Z",
+ "futures": [
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 45135.0,
+   "chg_pct": -2.73,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 46402.85,
+   "avg50": 59598.9,
+   "avg200": 68808.66,
+   "day_high": 46435.86,
+   "day_low": 44604.86,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": 0.81
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1482.7,
+   "chg_pct": -3.74,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1540.26,
+   "avg50": 1737.7,
+   "avg200": 2038.17,
+   "day_high": 1541.63,
+   "day_low": 1467.96,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": 1.36
+  }
+ ],
+ "bitcoin": {
+  "price": 45135.0,
+  "chg_pct": -2.73,
+  "prev_close": 46402.85,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 59598.9,
+  "avg200": 68808.66,
+  "day_low": 44604.86,
+  "day_high": 46435.86,
+  "move_7d_pct": -1.24,
+  "base_7d": "2026-12-14",
+  "move_30d_pct": -24.88,
+  "base_30d": "2026-11-21",
+  "move_90d_pct": -47.64,
+  "base_90d": "2026-09-22",
+  "quote_time": "2026-12-21T15:02:28.785708310Z",
+  "source": "coinbase"
+ },
+ "premarket_indications": [
+  {
+   "symbol": "YM",
+   "name": "Dow futures",
+   "chg_pct": 0.28,
+   "source": "websearch"
+  },
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures",
+   "chg_pct": 0.57,
+   "source": "websearch"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures",
+   "chg_pct": 0.61,
+   "source": "websearch"
+  }
+ ],
+ "prior_close_cash_indices": {
+  "date": "2026-12-18",
+  "dow": {
+   "close": 49575.19,
+   "chg_pct": 1.23
+  },
+  "sp500": {
+   "close": 7300.19,
+   "chg_pct": 1.44
+  },
+  "nasdaq_composite": {
+   "close": 24888.18,
+   "chg_pct": 1.92
+  },
+  "nasdaq100": {
+   "close": 27826.76,
+   "chg_pct": 1.53
+  },
+  "russell2000": {
+   "close": 2687.77,
+   "chg_pct": 0.75
+  },
+  "source": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/"
+ },
+ "unavailable": [
+  "ES",
+  "NQ",
+  "YM",
+  "RTY",
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "CL",
+  "BZ",
+  "NG",
+  "RB",
+  "HO",
+  "GC",
+  "SI",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "DX",
+  "VIX",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-18",
+  "ust2y": 4.81,
+  "ust10y": 4.98,
+  "ust30y": 5.37,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "note": "8am MT Mon Dec 21. FMP returned 'Bandwidth Limit Reach' (HTTP 429) again, so no FMP futures quotes and no Friday 2pm full study. BTC/ETH from Coinbase public API; premarket index-futures moves from CoinCodex (ES +0.57%, NQ +0.61%, YM +0.28%) to open the holiday-shortened Christmas week. Friday Dec 18 close: S&P 500 7,300.19 (+1.44%), Dow 49,575.19 (+1.23%), Nasdaq Composite 24,888.18 (+1.92%), Russell 2000 2,687.77 (+0.75%). CME FedWatch ~85% odds of a January hike; Senate voted Sunday to tighten chip export controls to China; Nov PCE and final Q3 GDP Wednesday; Christmas Eve 1pm ET close, markets shut Friday. Watchlist sync: dashboard (v20) and Analyzer (v4) identical (19 on); no write needed.",
+  "sources": {
+   "futures": "https://coincodex.com/article/97282/stock-market-today-sp-500-nasdaq-100-dow-futures-rise-ahead-of-shortened-christmas-trading-week",
+   "friday_close": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
+   "dow_futures": "https://www.fxleaders.com/news/2026/12/21/dow-futures-hold-near-49950-as-ai-sentiment-and-fed-outlook-frame-christmas-week/",
+   "bitcoin": "https://api.exchange.coinbase.com/products/BTC-USD/ticker"
+  }
+ }
+}

@@ -175,7 +175,8 @@ def check_values(lines, R, stocks, fut, etf, d, prior, alt_fut=None):
             continue
         for ln in lines:
             for m in re.finditer(label + r'(?: Treasury)?(?: yield)?(?: fell| rose| eased| climbed| was| at)?(?: to)?\s+' + NUM + '%', ln):
-                if abs(num(m.group(1)) - mac[key]) > 0.0051:
+                alt = (d.get('_alt_macro') or {}).get(key)   # 8am: kept 2pm sections may still quote the snapshot's print
+                if abs(num(m.group(1)) - mac[key]) > 0.0051 and (alt is None or abs(num(m.group(1)) - alt) > 0.0051):
                     R.err('wrong-yield', f'{label} yield: page says {m.group(1)}%, data says {mac[key]:.2f}%', clip(ln, m.start(), m.end()))
 
 
@@ -409,7 +410,8 @@ def main():
             fut = {f['symbol']: f for f in mm.get('futures') or []}
             alt_btc = d.get('bitcoin')
             mmac = {k: v for k, v in (mm.get('macro') or {}).items() if k in ('ust10y', 'ust2y', 'ust30y')}   # newer cash yields
-            d = dict(d, bitcoin=mm.get('bitcoin') or d.get('bitcoin'), macro=dict(d.get('macro') or {}, **mmac))
+            d = dict(d, bitcoin=mm.get('bitcoin') or d.get('bitcoin'), macro=dict(d.get('macro') or {}, **mmac),
+                     _alt_macro=d.get('macro') or {})
         prior = json.load(open(a[a.index('--prior') + 1])) if '--prior' in a else None
         check_values(lines, R, stocks, fut, etf, d, prior, alt_fut)
         check_aggregates(page, lines, R, stocks, d, prior)
