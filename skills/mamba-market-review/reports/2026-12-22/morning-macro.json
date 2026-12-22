@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-22",
+ "session": "morning-macro",
+ "generated_at": "2026-12-22T15:08:00Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7390.25,
+   "chg_pct": -0.39,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "as_of": "6:25am ET vs Mon 4pm ET"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 27851.25,
+   "chg_pct": -1.16,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "as_of": "6:25am ET vs Mon 4pm ET"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 50276.0,
+   "chg_pct": 0.08,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "as_of": "6:25am ET vs Mon 4pm ET"
+  },
+  {
+   "symbol": "RTY",
+   "name": "Russell 2000 futures (Mar)",
+   "last": 2710.8,
+   "chg_pct": -0.29,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "as_of": "6:25am ET vs Mon 4pm ET"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude",
+   "last": 84.33,
+   "chg_pct": 2.74,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://econotimes.com/Oil-Benchmarks-Gain-More-Than-2-as-Gold-and-Silver-Decline-1788847",
+   "as_of": "9:31am ET"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude",
+   "last": 93.53,
+   "chg_pct": 2.45,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://econotimes.com/Oil-Benchmarks-Gain-More-Than-2-as-Gold-and-Silver-Decline-1788847",
+   "as_of": "9:31am ET"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold (Feb)",
+   "last": 3607.2,
+   "chg_pct": -0.79,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "as_of": "premarket vs Mon 4pm ET"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver",
+   "last": 41.16,
+   "chg_pct": -1.68,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://econotimes.com/Oil-Benchmarks-Gain-More-Than-2-as-Gold-and-Silver-Decline-1788847",
+   "as_of": "9:31am ET"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 106.05,
+   "chg_pct": -0.1,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/united-states/currency",
+   "as_of": "Dec 22 intraday"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 17.0,
+   "chg_pct": -2.24,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
+   "as_of": "Mon Dec 21 close"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 45428.41,
+   "chg_pct": 0.96,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 44995.99,
+   "avg50": 58934.21,
+   "avg200": 68714.61,
+   "day_high": 45865.82,
+   "day_low": 44586.9,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": 0.65
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1471.0,
+   "chg_pct": -1.0,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1485.79,
+   "avg50": 1721.98,
+   "avg200": 2036.76,
+   "day_high": 1512.89,
+   "day_low": 1444.47,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": -0.79
+  }
+ ],
+ "bitcoin": {
+  "price": 45428.41,
+  "chg_pct": 0.96,
+  "prev_close": 44995.99,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 58934.21,
+  "avg200": 68714.61,
+  "day_low": 44586.9,
+  "day_high": 45865.82,
+  "move_7d_pct": 2.69,
+  "base_7d": "2026-12-15",
+  "move_30d_pct": -25.73,
+  "base_30d": "2026-11-22",
+  "move_90d_pct": -46.16,
+  "base_90d": "2026-09-23",
+  "quote_time": "2026-12-22T15:03:00Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-21",
+  "dow": {
+   "close": 49799.83,
+   "chg_pct": 0.45
+  },
+  "sp500": {
+   "close": 7349.16,
+   "chg_pct": 0.66
+  },
+  "nasdaq_composite": {
+   "close": 25017.28,
+   "chg_pct": 0.52
+  },
+  "russell2000": {
+   "close": 2695.66,
+   "chg_pct": 0.32
+  },
+  "vix": {
+   "close": 17.0,
+   "chg_pct": -2.24
+  },
+  "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+ },
+ "unavailable": [
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "NG",
+  "RB",
+  "HO",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-21",
+  "ust2y": 4.86,
+  "ust10y": 5.02,
+  "ust30y": 5.41,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "note": "8am MT Tue Dec 22. FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study on Dec 18 or Dec 21. Index futures, oil, gold, silver and dollar are dated news quotes at differing times (see as_of), not one simultaneous tape. House passed the chip export bill 331-0 Monday; it awaits the President. Correction: the Dec 21 snapshot's S&P 500 close for Dec 18 (7,300.19) should be 7,301.33 per Monday's +47.83-point change to 7,349.16. Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "futures": "https://thecompanychronicle.com/story/before-the-bell-december-22-2026",
+   "oil_silver": "https://econotimes.com/Oil-Benchmarks-Gain-More-Than-2-as-Gold-and-Silver-Decline-1788847",
+   "dollar": "https://tradingeconomics.com/united-states/currency",
+   "prior_close": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
+   "open": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+   "fed_odds": "https://aktiencheck.de/en/artikel/fed-zinserhoehung-januar-2027-wahrscheinlichkeit",
+   "calendar": "https://investrade.com/morning-preview-december-22-2026/",
+   "bitcoin_flows": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce",
+   "bitcoin": "https://api.exchange.coinbase.com/products/BTC-USD/ticker"
+  }
+ }
+}
