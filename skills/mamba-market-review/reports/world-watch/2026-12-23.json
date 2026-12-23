@@ -1,0 +1,100 @@
+{
+  "push_headlines": [
+    "Brent crude settled at $90.65 (-3.46%) after President Trump said there is no immediate plan for new military action against Iran.",
+    "China is weighing a rare earth export ban if the US chip bill becomes law, Reuters reported; the Hang Seng +1.63% and the Nikkei 225 -1.34%.",
+    "Europe rose for a fifth day, with the STOXX 600 +1.00% and the DAX +1.41%; Brazil's Ibovespa +0.63%."
+  ],
+  "on_notice": [
+    "President Trump has not said whether he will sign the AI chip export bill. The deadline is expected to be January 2, and Reuters reports China is considering an outright rare earth export ban in response.",
+    "Tanker attacks near the Strait of Hormuz remain a risk for crude, even after Wednesday's drop.",
+    "Holiday hours: US trading ends early Thursday and US markets are closed Friday. Brazil's exchange is closed until Monday, December 28."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asia split on Wednesday: Tokyo fell with US chip stocks, while Seoul recovered late in the day.",
+      "detail": "The Nikkei 225 -1.34% to 60,196.41, with chip-equipment makers Tokyo Electron and Advantest leading the losses. The Kospi +0.97% to 5,223.45, helped by Samsung Electronics +1.06%, while SK Hynix -0.42%.",
+      "sources": [
+        {
+          "name": "TradingKey",
+          "url": "https://tradingkey.com/analysis/stocks/more/262358939-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-tradingkey"
+        },
+        {
+          "name": "US News / AP",
+          "url": "https://www.usnews.com/news/business/articles/2026-12-23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street"
+        },
+        {
+          "name": "Squawk News",
+          "url": "https://squawknews.com/news/1144750-asian-markets-close-nikkei-1-3-hang-seng-1-6-shanghai-0-7-kospi-1-0"
+        }
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong rallied and Shanghai slipped as Beijing weighed its answer to the US chip bill.",
+      "detail": "The Hang Seng +1.63% to 22,593.49, while the Shanghai Composite -0.68% to 3,578.63 as export-control worries weighed on technology shares. Reuters reported that China is considering tighter rare earth export limits, including an outright ban, if the US goes ahead with the bill.",
+      "sources": [
+        {
+          "name": "Bastille Post",
+          "url": "https://bastillepost.com/global/article/6482574-hong-kong-stocks-close-higher-wednesday-16"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-closes-0-68-prozent-lower-at-3-578-63/70697221"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "European stocks rose for a fifth day, led by banks and defense shares.",
+      "detail": "The STOXX 600 +1.00% to 657.07, the DAX +1.41% to 26,305.62, the CAC 40 +1.07% to 8,355.68 and the FTSE 100 +0.97% to 10,907.42. Energy shares lagged as oil fell. Imperial Brands +6.7% after an Altria-led group made a final offer for the company.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-rise-5th-straight-184837318.html"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/imperial-brands-jumps-67-as-stoxx-600-gains-1-before-christmas/"
+        },
+        {
+          "name": "Squawk News",
+          "url": "https://squawknews.com/news/1148445-european-markets-close-higher-euro-stoxx-50-1-11-dax-1-41-cac-40-1-07-ftse-100-0-97"
+        }
+      ]
+    },
+    "latam": {
+      "headline": "Brazil's Ibovespa headed into Christmas higher, lifted by banks, Vale and optimism about the next economic team.",
+      "detail": "The Ibovespa +0.63% to 166,987.43. The dollar was little changed at about 5.65 reais. The IPCA-15, a mid-month inflation reading, showed prices up 0.67% for December.",
+      "sources": [
+        {
+          "name": "InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/"
+        },
+        {
+          "name": "SpaceMoney",
+          "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-23-12-2026"
+        },
+        {
+          "name": "BPMoney",
+          "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-063-fecha-166-mil-pontos-dolar-cai-564/"
+        }
+      ]
+    },
+    "mideast": {
+      "headline": "Oil gave back Tuesday's jump as fears of a wider conflict with Iran eased.",
+      "detail": "Brent crude settled at $90.65 (-3.46%) and WTI crude at $81.29 (-3.62%). President Trump said the US has no immediate plan for new military action against Iran. US crude inventories also grew by 828,000 barrels last week, when analysts had expected a decline.",
+      "sources": [
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/brent-settles-at-9065-and-wti-at-8129-as-iran-supply-fears-ease-my0ngmxn"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699"
+        }
+      ]
+    }
+  }
+}
