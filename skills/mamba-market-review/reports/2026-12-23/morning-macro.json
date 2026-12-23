@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-23",
+ "session": "morning-macro",
+ "generated_at": "2026-12-23T15:13:29Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7395.0,
+   "chg_pct": 0.16,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket vs Tue settle"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 27829.0,
+   "chg_pct": 0.05,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket vs Tue settle"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 50356.0,
+   "chg_pct": 0.36,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket vs Tue settle"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude",
+   "last": 81.42,
+   "chg_pct": -3.46,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket; % computed from -2.92 change"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude",
+   "last": 90.52,
+   "chg_pct": -3.6,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket; % computed from -3.38 change"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold",
+   "last": 3619.6,
+   "chg_pct": 0.34,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-23-2026/",
+   "as_of": "Wed premarket; % computed from +12.30 change"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver",
+   "last": 40.86,
+   "chg_pct": -1.04,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://econotimes.com/Oil-Benchmarks-Fall-With-WTI-Quoted-at-81-67-a-Barrel-1789270",
+   "as_of": "9:32am ET; 40.859 quoted"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 106.43,
+   "chg_pct": 0.3,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/united-states/currency",
+   "as_of": "Dec 23 intraday"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 17.35,
+   "chg_pct": 2.06,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+   "as_of": "Tue Dec 22 close"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 46451.67,
+   "chg_pct": -3.18,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 47976.41,
+   "avg50": 58360.26,
+   "avg200": 68649.33,
+   "day_high": 48085.86,
+   "day_low": 46188.57,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": 2.25
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1494.88,
+   "chg_pct": -3.24,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1544.87,
+   "avg50": 1707.88,
+   "avg200": 2036.57,
+   "day_high": 1547.97,
+   "day_low": 1483.54,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": 1.62
+  }
+ ],
+ "bitcoin": {
+  "price": 46451.67,
+  "chg_pct": -3.18,
+  "prev_close": 47976.41,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 58360.26,
+  "avg200": 68649.33,
+  "day_low": 46188.57,
+  "day_high": 48085.86,
+  "move_7d_pct": 5.61,
+  "base_7d": "2026-12-16",
+  "move_30d_pct": -24.09,
+  "base_30d": "2026-11-23",
+  "move_90d_pct": -44.95,
+  "base_90d": "2026-09-24",
+  "quote_time": "2026-12-23T15:13:29Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-22",
+  "dow": {
+   "close": 49781.23,
+   "chg_pct": -0.04
+  },
+  "sp500": {
+   "close": 7318.07,
+   "chg_pct": -0.42
+  },
+  "nasdaq_composite": {
+   "close": 24745.98,
+   "chg_pct": -1.08
+  },
+  "russell2000": {
+   "close": 2676.87,
+   "chg_pct": -0.7
+  },
+  "vix": {
+   "close": 17.35,
+   "chg_pct": 2.06
+  },
+  "sox": {
+   "close": 9662.63,
+   "chg_pct": -4.57
+  },
+  "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+ },
+ "unavailable": [
+  "RTY",
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "NG",
+  "RB",
+  "HO",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-22",
+  "ust2y": 4.85,
+  "ust10y": 5.02,
+  "ust30y": 5.41,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "releases": {
+   "pce_yoy": 3.8,
+   "pce_mom": 0.1,
+   "core_pce_yoy": 3.4,
+   "core_pce_mom": 0.2,
+   "gdp_q3_final": 4.3,
+   "durable_goods_mom": -1.6,
+   "initial_claims": 181000,
+   "new_home_sales_nov": 562000,
+   "new_home_sales_oct": 632000
+  },
+  "note": "8am MT Wed Dec 23. FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study on Dec 18, 21 or 22. Futures, oil, metals and dollar are dated news quotes at differing times (see as_of), not one simultaneous tape. No dated Russell 2000 futures level was found. EconoTimes' WTI percent change (-3.58%) did not reconcile with Tuesday's settle, so Investrade's oil quotes are used. Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "inv": "https://investrade.com/morning-preview-december-23-2026/",
+   "eco": "https://econotimes.com/Oil-Benchmarks-Fall-With-WTI-Quoted-at-81-67-a-Barrel-1789270",
+   "te": "https://tradingeconomics.com/united-states/currency",
+   "ceo": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+   "cc": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026",
+   "ts": "https://pro.thestreet.com/stock-market-today",
+   "ya": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "pce": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+   "cen": "https://www.census.gov/construction/nrs/current/index.html",
+   "nh": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+   "zh": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+   "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+   "bg": "https://finance.biggo.com/news/0e229c4d-c89b-4975-a8d4-8475e91f3511",
+   "flow": "https://www.tokenpost.com/news/investing/80994",
+   "bitcoin": "https://api.exchange.coinbase.com/products/BTC-USD/ticker"
+  }
+ }
+}
