@@ -1,0 +1,58 @@
+{
+  "push_headlines": [
+    "Brent crude settled at $93.90 (+3.63%) as tanker attacks near the Strait of Hormuz intensified.",
+    "Chip stocks dragged Asia lower: the Kospi -2.21% and the Nikkei 225 -0.69%, after Congress passed AI chip export limits.",
+    "Europe rose for a fourth day, with the DAX +0.59% to 25,939.93; Brazil's Ibovespa -0.86%."
+  ],
+  "on_notice": [
+    "The AI chip export package is on President Trump's desk; it was unclear Monday whether he would sign, and China has threatened to retaliate.",
+    "Iran's Revolutionary Guard says four tankers caught fire Tuesday. The reports were not independently confirmed, and any new headline could move crude quickly.",
+    "Pre-holiday trading is thin, which can exaggerate moves. Brazil's IPCA-15 inflation reading is due Wednesday."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asia's rebound stalled Tuesday as new US chip export limits hit technology shares, hardest in Seoul.",
+      "detail": "The Kospi -2.21% to 5,173.41, with SK Hynix -5.21% and Samsung Electronics -3.61%. The Nikkei 225 -0.69% to 61,013.60, ending a four-day winning streak.",
+      "sources": [
+        {"name": "France 24 / AFP", "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/kospi-closes-down-22-as-chip-stocks-slide-toyota-hits-9-month-high/"},
+        {"name": "FXStreet", "url": "https://www.fxstreet.com/news/asian-stocks-slide-as-concerns-about-export-restrictions-on-us-chips-hit-tech-shares-202612220625"}
+      ]
+    },
+    "china": {
+      "headline": "Beijing threatened to retaliate after Congress passed limits on AI chip exports; mainland shares slipped.",
+      "detail": "The Shanghai Composite -0.59% to 3,603.06, while the Hang Seng was little changed, about +0.1% near 22,231. The House passed the package 331 to 0 on Monday, after the Senate. It restricts advanced AI chip exports to China, requires location tracking in chips and presses allies to match US controls.",
+      "sources": [
+        {"name": "France 24 / AFP", "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"},
+        {"name": "NBC News", "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"},
+        {"name": "Yahoo News", "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks rose for a fourth day, as oil, bank and auto shares outweighed weak chipmakers.",
+      "detail": "The STOXX 600 +0.53%, the DAX +0.59% to 25,939.93, the CAC 40 +0.55% to 8,267.09 and the FTSE 100 +0.45% to 10,802.32. Shell +2.4% on higher oil prices, while STMicroelectronics -4.2%. Reckitt Benckiser -7.7% after lowering its revenue growth guidance.",
+      "sources": [
+        {"name": "finanzen.ch", "url": "https://finanzen.ch/nachrichten/aktien/european-stocks-close-higher-despite-u-s-ai-chip-restrictions-on-china-1036850878"},
+        {"name": "France 24 / AFP", "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"}
+      ]
+    },
+    "latam": {
+      "headline": "Brazil's Ibovespa gave back part of Monday's gain as Wall Street's chip selloff soured the mood.",
+      "detail": "The Ibovespa -0.86% to 165,944.87. The dollar was little changed at about 5.65 reais in thin Christmas-week trading. Investors also weighed a postponed tax reform and the makeup of the next Finance Ministry team.",
+      "sources": [
+        {"name": "Money Times", "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-22-12-26-lils/"},
+        {"name": "SpaceMoney", "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-22-12-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil jumped as attacks on tankers widened beyond the Strait of Hormuz.",
+      "detail": "Brent crude settled at $93.90 (+3.63%) and WTI crude at $84.34 (+3.27%), both February contracts. Iran said four more tankers caught fire Tuesday, and the Houthis claimed new strikes on Saudi energy sites; neither claim was independently confirmed. Expectations of a 2027 oil surplus could limit further gains.",
+      "sources": [
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"},
+        {"name": "GlobalEye24", "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"},
+        {"name": "Investor Ideas", "url": "https://www.investorideas.com/news/2026/energy/12222-brent-crude-tops-93-on-houthi-strike-claims-and-reported.asp"}
+      ]
+    }
+  }
+}
