@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-24",
+ "session": "morning-macro",
+ "generated_at": "2026-12-24T15:03:42Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7460.0,
+   "chg_pct": 0.26,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket vs Wed settle"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 28238.0,
+   "chg_pct": 0.34,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket vs Wed settle"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 50616.0,
+   "chg_pct": 0.26,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket vs Wed settle"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude",
+   "last": 81.03,
+   "chg_pct": -0.32,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket; % computed from -0.26 change"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude",
+   "last": 88.21,
+   "chg_pct": -0.27,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket; % computed from -0.24 change; appears to be a later contract month than the one that settled at 90.65 Wed"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold",
+   "last": 3661.3,
+   "chg_pct": 1.18,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://investrade.com/morning-preview-december-24-2026/",
+   "as_of": "Thu premarket; % computed from +42.70 change"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver (spot)",
+   "last": 42.7,
+   "chg_pct": 1.71,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612240930",
+   "as_of": "Thu 09:30 UTC spot quote, read via search result (page blocks direct reads)"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 106.02,
+   "chg_pct": -0.32,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/united-states/currency",
+   "as_of": "Dec 24 intraday"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 15.68,
+   "chg_pct": -9.63,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "as_of": "Wed Dec 23 close"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 49136.3,
+   "chg_pct": 4.54,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 47002.85,
+   "avg50": 57753.58,
+   "avg200": 68580.1,
+   "day_high": 49149.74,
+   "day_low": 46850,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": 5.78
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1577.32,
+   "chg_pct": 3.48,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1524.34,
+   "avg50": 1692.93,
+   "avg200": 2036.35,
+   "day_high": 1579.4,
+   "day_low": 1519.53,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": 5.51
+  }
+ ],
+ "bitcoin": {
+  "price": 49136.3,
+  "chg_pct": 4.54,
+  "prev_close": 47002.85,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 57753.58,
+  "avg200": 68580.1,
+  "day_low": 46850,
+  "day_high": 49149.74,
+  "move_7d_pct": 9.75,
+  "base_7d": "2026-12-17",
+  "move_30d_pct": -17.75,
+  "base_30d": "2026-11-24",
+  "move_90d_pct": -41.57,
+  "base_90d": "2026-09-25",
+  "quote_time": "2026-12-24T15:03:42Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-23",
+  "dow": {
+   "close": 50106.46,
+   "chg_pct": 0.65
+  },
+  "sp500": {
+   "close": 7378.44,
+   "chg_pct": 0.82
+  },
+  "nasdaq_composite": {
+   "close": 25028.96,
+   "chg_pct": 1.14
+  },
+  "russell2000": {
+   "close": 2688.78,
+   "chg_pct": 0.44
+  },
+  "vix": {
+   "close": 15.68,
+   "chg_pct": -9.63
+  },
+  "sox": {
+   "close": 9831.26,
+   "chg_pct": 1.75
+  },
+  "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-23",
+  "pct_note": "Levels from CEO Economy. Its percent changes were measured from Monday's close, so moves here are computed from Tuesday's closes in the 2026-12-23 snapshot; TheStreet Pro and Swingfolio agree."
+ },
+ "unavailable": [
+  "RTY",
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "NG",
+  "RB",
+  "HO",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-23",
+  "ust2y": 4.86,
+  "ust10y": 5.03,
+  "ust30y": 5.42,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "note": "8am MT Thu Dec 24 (US stocks close 1pm ET; closed Fri Dec 25). FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study on Dec 18, 21, 22 or 23. Futures, oil, metals and dollar are dated news quotes at differing times (see as_of), not one simultaneous tape. RTY and HG have only rounded news moves (+0.3%, +1.1%), so they stay in unavailable. Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "inv": "https://investrade.com/morning-preview-december-24-2026/",
+   "ts": "https://pro.thestreet.com/stock-market-today/2026-12-24",
+   "ts23": "https://pro.thestreet.com/stock-market-today/2026-12-23",
+   "te": "https://tradingeconomics.com/united-states/currency",
+   "ceo": "https://ceoeconomy.com/article/nyse-market-close-2026-12-23",
+   "swing": "https://swingfolio.com/daily/us/2026-12-23/afternoon",
+   "fx": "https://fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612240930",
+   "open": "https://businessupturn.com/usa/money/us-markets/us-market-today-december-24-wall-street-opens-higher-on-christmas-eve-as-dow-s-p-500-and-nasdaq-extend-gains/",
+   "fox": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+   "aj": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "flow": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/",
+   "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+   "bitcoin": "https://api.exchange.coinbase.com/products/BTC-USD/ticker"
+  }
+ }
+}
