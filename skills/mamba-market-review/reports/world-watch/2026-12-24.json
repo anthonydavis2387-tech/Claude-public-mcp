@@ -1,0 +1,57 @@
+{
+  "push_headlines": [
+    "The US and China extended their trade truce by six months, to July 10, 2027; the Nikkei 225 +0.70% and the Hang Seng +0.46%.",
+    "President Trump told NBC News he will sign the AI chip export bill, which Beijing has threatened to answer, CNBC reported.",
+    "Brent crude settled at $90.80 (+0.17%) in thin trading; the STOXX 600 +0.19% to its highest close since November 16."
+  ],
+  "on_notice": [
+    "The AI chip export bill: President Trump says he will sign it once it reaches him, and Reuters has reported that China is considering broad new rare earth restrictions in response.",
+    "Attacks on Gulf shipping continue, including two tankers reportedly hit off Oman. Oil does not trade Friday, so any weekend news would first show up in prices when trading resumes.",
+    "Holiday hours: US markets are closed Friday for Christmas, and Brent and WTI trading resumes for the Monday, December 28 session."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo and Seoul rose after Washington and Beijing extended their trade truce.",
+      "detail": "The Nikkei 225 +0.70% to 60,615.39, as technology shares followed US peers higher and lower oil prices helped. The Topix +0.66% to 3,925.33. The Kospi +0.44% to 5,246.43, but it again failed to hold above 5,300 even with heavy buying by institutions.",
+      "sources": [
+        {"name": "CNBC", "url": "https://cnbc.com/2026/12/23/stock-market-today-live-updates.html"},
+        {"name": "ad-hoc-news", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-higher-at-60-615-39-on-tech-support/70699178"},
+        {"name": "MoneyToday", "url": "https://www.mt.co.kr/en/stock/2026/12/24/2026122416154987730"}
+      ]
+    },
+    "china": {
+      "headline": "The US-China trade truce now runs to July 10, 2027, but the fight over chips is not settled.",
+      "detail": "The Hang Seng +0.46% to 22,697.41 and the Shanghai Composite +0.14% to 3,583.72. China's Ministry of Commerce confirmed the six-month extension on Thursday. A senior US official said the agreement is narrow and leaves out export controls, so the chip bill and any rare earth response remain open.",
+      "sources": [
+        {"name": "Armenpress", "url": "https://armenpress.am/en/article/1269204"},
+        {"name": "Stock Analysis", "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/"},
+        {"name": "Fox Business", "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"}
+      ]
+    },
+    "europe": {
+      "headline": "European stocks edged up in a short, thin Christmas Eve session.",
+      "detail": "The STOXX 600 +0.19% to 658.29, its highest close since November 16. The FTSE 100 +0.36% to 10,946.32, though reports of its close vary slightly. The CAC 40 +0.30% to 8,382.20. Germany, Italy and Switzerland were closed, so there is no DAX move for the day.",
+      "sources": [
+        {"name": "QNC News", "url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"},
+        {"name": "MLQ.ai", "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"},
+        {"name": "Oninvest", "url": "https://en.oninvest.com/article/european-stocks-rose-on-christmas-eve-following-the-extension-of-the-u-s-china-truce"}
+      ]
+    },
+    "latam": {
+      "headline": "Mexico finished a half day slightly higher while Brazil was closed.",
+      "detail": "Mexico's IPC +0.07% to 70,820.65, and +1.41% for the week. The dollar ended near 19.84 pesos, with the peso +0.25%. Brazil's exchange was shut for Christmas Eve; the Ibovespa last closed at 166,987.43 on Wednesday.",
+      "sources": [
+        {"name": "El CEO", "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-24-de-diciembre-de-2026-cierre/"},
+        {"name": "Milenio", "url": "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-24-diciembre-2026"},
+        {"name": "Rio Times", "url": "https://www.riotimesonline.com/asia-intelligence-brief-thursday-december-24-2026/"}
+      ]
+    },
+    "mideast": {
+      "headline": "Oil was nearly flat after Wednesday's drop, even as attacks on Gulf shipping continued.",
+      "detail": "Brent crude settled at $90.80 (+0.17%) and WTI crude at $80.93 (-0.44%). President Trump's comment that there is no immediate plan for new action against Iran kept prices calm. Two tankers were reportedly hit off Oman, but Gulf exports have nearly recovered to pre-war levels.",
+      "sources": [
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/brent-settles-at-9080-and-wti-at-8093-as-iran-fears-ease-my22vttz"}
+      ]
+    }
+  }
+}
