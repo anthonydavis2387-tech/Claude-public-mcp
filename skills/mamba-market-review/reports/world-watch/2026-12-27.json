@@ -1,0 +1,96 @@
+{
+  "push_headlines": [
+    "President Trump now says he will let the China AI chip export bill become law without his signature, reversing his pledge to sign it; the deadline is January 1.",
+    "A tanker was set ablaze off Jubail, Saudi Arabia, on Saturday, and Iran claimed more mine hits near the Strait of Hormuz.",
+    "In Friday's thin Asian trading, the Nikkei 225 -0.61% and the Shanghai Composite -0.72%, led lower by chip shares."
+  ],
+  "on_notice": [
+    "Beijing's answer to the chip bill: it has threatened countermeasures, and Reuters has reported that China is considering broader rare earth export limits, possibly including a ban.",
+    "Oil's first full session since Christmas Eve: Brent last settled at $90.80, before the weekend's tanker attacks, and the February Brent contract expires Wednesday, December 30.",
+    "Thin holiday trading: volumes are likely to stay low this week, which can exaggerate price swings. UK markets are closed Monday for the Boxing Day bank holiday, and the Fed minutes are due Wednesday."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo slipped on Friday as chip shares fell; Seoul reopens Monday after the Christmas break.",
+      "detail": "The Nikkei 225 -0.61% to 60,245.04 on Friday, and -0.39% for the week. The Topix -0.37%. Tokyo Electron and Advantest were among the decliners after President Trump said he would sign the chip bill, a position he reversed on Sunday. Japan and mainland China were the only major Asian markets open Friday.",
+      "sources": [
+        {
+          "name": "Asymmetry",
+          "url": "https://asymmetry.news/asia-close-december-25-2026/"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://tradingview.com/news/binance_news:1cf70481f094b:0-asia-night-session-nikkei-futures-edge-lower-overnight-korea-hong-kong-and-taiwan-night-sessions-closed"
+        }
+      ]
+    },
+    "china": {
+      "headline": "The chip bill is set to become law without President Trump's signature, and Beijing has threatened to respond.",
+      "detail": "President Trump said Sunday that the bill is unnecessary and harms relations with Beijing, but he is not vetoing it. It would bar licenses to sell the most advanced AI chips to companies in China. He also said a large Chinese farm purchase is now dead, though Beijing has not announced any cancellation. On Friday the Shanghai Composite -0.72% to 3,557.74 and the Shenzhen Component -1.60% to 10,310.05. Hong Kong was closed and reopens Monday.",
+      "sources": [
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+        },
+        {
+          "name": "Asymmetry",
+          "url": "https://asymmetry.news/asia-close-december-25-2026/"
+        },
+        {
+          "name": "Edge Consultancy",
+          "url": "https://edgeconsultancykw.com/asia-market-wrap-25-december-2026/"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "No new European session since Christmas Eve, when the STOXX 600 ended at its highest close since November 16.",
+      "detail": "The STOXX 600 last closed at 658.29 and the FTSE 100 at 10,946.32, both in Thursday's shortened session. Frankfurt, Zurich and Milan did not trade that day, so the DAX's last close is Wednesday's. London stays closed Monday for the Boxing Day bank holiday, so its first reaction to the weekend's news comes Tuesday.",
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+        },
+        {
+          "name": "QNC News",
+          "url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+        },
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/bank-holidays"
+        }
+      ]
+    },
+    "latam": {
+      "headline": "A quiet weekend for Latin American markets, with Brazil's presidential inauguration ahead on January 1.",
+      "detail": "The Ibovespa last closed at 166,987.43 (+0.63%), before the Christmas break, which leaves it 20.1% below its October 9 peak. Mexico's IPC last closed at 70,820.65 (+0.07%). Weekend quotes put the dollar near 5.64 reais and 19.85 pesos.",
+      "sources": [
+        {
+          "name": "Rio Times, December 27",
+          "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-december-27-2026/"
+        },
+        {
+          "name": "Rio Times, December 26",
+          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-26-2026/"
+        }
+      ]
+    },
+    "mideast": {
+      "headline": "Tanker attacks continued over the weekend while oil markets were shut.",
+      "detail": "An unknown projectile hit a tanker about 69 nautical miles northeast of Jubail on Saturday and started a fire; the crew was reported safe. Iran's navy and Revolutionary Guards claimed more tankers hit mines near the Strait of Hormuz, which has not been independently confirmed. Treasury Secretary Scott Bessent called similar claims lies on Thursday. Iraq also raised its security forces to the highest alert. Brent crude last settled at $90.80 and WTI crude at $80.93, both on Thursday.",
+      "sources": [
+        {
+          "name": "JBizNews",
+          "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/"
+        },
+        {
+          "name": "Global Oil Shock",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-iran-mine-claims-iraq-alert-26-december-2026/"
+        }
+      ]
+    }
+  }
+}
