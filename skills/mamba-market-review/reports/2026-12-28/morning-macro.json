@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-28",
+ "session": "morning-macro",
+ "generated_at": "2026-12-28T15:04:14Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7449.0,
+   "chg_pct": -0.61,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 28, vs Thu settle (page rounds to whole points)"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 27981.0,
+   "chg_pct": -1.03,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 28, vs Thu settle"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 50732.0,
+   "chg_pct": -0.29,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 28, vs Thu settle"
+  },
+  {
+   "symbol": "RTY",
+   "name": "Russell 2000 futures (Mar)",
+   "last": 2715.0,
+   "chg_pct": -0.18,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 28, vs Thu settle"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude",
+   "last": 80.28,
+   "chg_pct": -0.8,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+   "as_of": "2026-12-28 about 10:00am ET"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude",
+   "last": 90.31,
+   "chg_pct": -0.54,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "as_of": "Dec 28 intraday, front month (February); March trades near 88"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold",
+   "last": 3595.9,
+   "chg_pct": -1.39,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+   "as_of": "2026-12-28 about 10:00am ET"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver (spot)",
+   "last": 41.81,
+   "chg_pct": -1.51,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/silver",
+   "as_of": "Dec 28 intraday, SPOT; earlier snapshots used March futures"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 106.43,
+   "chg_pct": 0.33,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/united-states/currency",
+   "as_of": "Dec 28 intraday"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 16.81,
+   "chg_pct": 13.38,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+   "as_of": "2026-12-28 about 10:00am ET"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 48571.89,
+   "chg_pct": -1.38,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 49249.08,
+   "avg50": 55024.44,
+   "avg200": 68245.67,
+   "day_high": 49403.66,
+   "day_low": 47646.46,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": -1.87
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1540.08,
+   "chg_pct": -2.38,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1577.69,
+   "avg50": 1624.73,
+   "avg200": 2034.02,
+   "day_high": 1582.5,
+   "day_low": 1520.53,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": -2.27
+  }
+ ],
+ "bitcoin": {
+  "price": 48571.89,
+  "chg_pct": -1.38,
+  "prev_close": 49249.08,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 55024.44,
+  "avg200": 68245.67,
+  "day_low": 47646.46,
+  "day_high": 49403.66,
+  "move_7d_pct": 7.95,
+  "base_7d": "2026-12-21",
+  "move_30d_pct": -18.11,
+  "base_30d": "2026-11-28",
+  "move_90d_pct": -41.93,
+  "base_90d": "2026-09-29",
+  "quote_time": "2026-12-28T15:04:14Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-24",
+  "dow": {
+   "close": 50539.15,
+   "chg_pct": 0.86
+  },
+  "sp500": {
+   "close": 7430.93,
+   "chg_pct": 0.71
+  },
+  "nasdaq_composite": {
+   "close": 25187.15,
+   "chg_pct": 0.63
+  },
+  "russell2000": {
+   "close": 2701.4,
+   "chg_pct": 0.47
+  },
+  "vix": {
+   "close": 14.82,
+   "chg_pct": -5.48
+  },
+  "sox": {
+   "close": 9743.25,
+   "chg_pct": -0.9
+  },
+  "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+ },
+ "intraday_cash_indices": {
+  "as_of": "2026-12-28 about 10:00am ET",
+  "sp500": {
+   "last": 7389.81,
+   "chg_pct": -0.55
+  },
+  "dow": {
+   "last": 50334.1,
+   "chg_pct": -0.41
+  },
+  "nasdaq_composite": {
+   "last": 24957.94,
+   "chg_pct": -0.91
+  },
+  "russell2000": {
+   "last": 2696.24,
+   "chg_pct": -0.19
+  },
+  "source": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+ },
+ "unavailable": [
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "NG",
+  "RB",
+  "HO",
+  "HG",
+  "PL",
+  "PA",
+  "ZM",
+  "CC",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-24",
+  "ust2y": 4.85,
+  "ust10y": 5.04,
+  "ust30y": 5.43,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "ust10y_intraday": 5.02,
+  "goods_trade_deficit_nov_bn": 162.7,
+  "note": "8am MT Mon Dec 28. FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study on Dec 18, 21, 22, 23 or 24. Natural gas is down sharply but sources conflict on the size, so no NG quote is recorded. Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "yh": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+   "row": "https://www.regardsofwallstreet.com/premarket",
+   "dx": "https://tradingeconomics.com/united-states/currency",
+   "bz": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "si": "https://tradingeconomics.com/commodity/silver",
+   "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+   "ap": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
+   "cnbc": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "trade": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
+   "mlab": "https://marketintellabs.com/research/week-ahead-fomc-minutes-land-as-the-10-year-holds-above-5",
+   "cal": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/",
+   "btc": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48k-trump-115216072.html",
+   "flow": "https://www.tokenpost.com/news/investing/82713"
+  }
+ }
+}
