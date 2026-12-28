@@ -1,0 +1,108 @@
+{
+  "push_headlines": [
+    "The US struck military sites in Havana early Monday; Cuba cut diplomatic ties, and President Trump said \"we're not finished.\"",
+    "Two more tankers were hit near Oman in the Strait of Hormuz on Monday, yet Brent crude settled at $90.15 (-0.70%).",
+    "Chip curbs weighed on Asia: the Kospi -2.05%, the Hang Seng -1.38% and the Nikkei 225 -0.49%."
+  ],
+  "on_notice": [
+    "Cuba: President Trump has left the door open to more strikes and warned of overwhelming force if Havana retaliates, while Cuba says it wants to prevent an escalation.",
+    "Beijing's answer to the chip bill: the Foreign Ministry promised resolute measures on Monday if the US enforces the new limits, and Reuters has reported that broader rare earth export curbs are under consideration.",
+    "London reopens Tuesday after the Boxing Day holiday, the Fed minutes are due Wednesday, and holiday trading remains thin, which can exaggerate price swings."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asian markets fell as US chip export limits moved closer to becoming law, with Seoul hit hardest.",
+      "detail": "The Kospi -2.05% to 5,139.09 as Seoul reopened after Christmas. The Nikkei 225 -0.49% to 59,947.27, its close back below 60,000. Taiwan's Taiex -0.45% to 37,870.34. Chip shares slipped after President Trump said he would let the export bill become law without his signature. Tonight looks steadier: CNBC reported Monday evening that the region's markets were set to open higher, with Chicago-traded Nikkei futures at 60,820.",
+      "sources": [
+        {
+          "name": "NEXUS Morning Note",
+          "url": "https://nexusresearchreports.substack.com/p/nexus-technology-morning-note-154"
+        },
+        {
+          "name": "Nikkei",
+          "url": "https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/"
+        },
+        {
+          "name": "ZAi FX",
+          "url": "https://zai.diamond.jp/articles/-/501468"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    "china": {
+      "headline": "Beijing repeated its threat to respond if the US enforces the new chip limits.",
+      "detail": "Foreign Ministry spokesperson Guo Jiakun said Monday that China would take resolute measures if the restrictions are enforced. Reuters reported last week that Beijing is weighing broader rare earth export curbs, possibly including a ban; we found no report that any have been announced. The Hang Seng -1.38% to 22,383.55 as Hong Kong reopened, and the Shanghai Composite -0.11% to 3,553.67.",
+      "sources": [
+        {
+          "name": "COINOTAG",
+          "url": "https://en.coinotag.com/china-foreign-ministry-warns-retaliation-us-chip-bill-rare-earth-exposure"
+        },
+        {
+          "name": "BNN Bloomberg / Reuters",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "name": "NEXUS Morning Note",
+          "url": "https://nexusresearchreports.substack.com/p/nexus-technology-morning-note-154"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "European shares closed higher in thin trading, looking past the strike on Cuba.",
+      "detail": "The STOXX 600 +0.44%, the DAX +0.57% and the CAC 40 +0.23%. Defense group Rheinmetall was among the leaders in Frankfurt, while automakers and chipmaker STMicroelectronics slipped. London was closed for the Boxing Day holiday, so the FTSE 100 first reacts to the weekend's news on Tuesday.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally"
+        }
+      ]
+    },
+    "latam": {
+      "headline": "The US struck military sites in Havana, and Cuba cut diplomatic ties; Brazil's stocks recovered to finish flat.",
+      "detail": "US officials said F-35 jets hit four warehouse units that held Cuban military drones. Cuba's president said one person was injured. Officials told CBS that no further strikes were planned, but President Trump said \"we're not finished.\" The Ibovespa +0.01% to 166,996.88 after an early drop, and Mexico's IPC +0.31% to 71,043.25. The dollar ended near 5.68 reais and 19.90 pesos, as both currencies weakened.",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-stocks-trim-losses-after-us-cuba-strike-dec-28-2026/"
+        },
+        {
+          "name": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-28-de-diciembre-de-2026-cierre/"
+        },
+        {
+          "name": "Milenio",
+          "url": "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-28-diciembre-2026"
+        }
+      ]
+    },
+    "mideast": {
+      "headline": "Two more tankers were hit near Oman, but oil still settled lower.",
+      "detail": "Unknown projectiles struck two tankers in the Strait of Hormuz on Monday, one near Kumzar and one near Khasab; one crew member was injured. Iran has rejected direct talks unless sanctions are lifted and the US naval blockade of its ports ends. Brent crude settled at $90.15 (-0.70%) and WTI crude at $79.89 (-1.29%), both February contracts. A stronger dollar, thin trading and expectations of a supply glut next year held prices back.",
+      "sources": [
+        {
+          "name": "Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-919633"
+        },
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/brent-settles-at-9015-and-wti-at-7989-as-a-cuba-strike-fails-to-lift-oil-my7soxod"
+        }
+      ]
+    }
+  }
+}
