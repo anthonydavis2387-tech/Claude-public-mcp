@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-29",
+ "session": "morning-macro",
+ "generated_at": "2026-12-29T15:04:21Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7469.0,
+   "chg_pct": -0.15,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 29, vs Mon settle (page rounds to whole points)"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 28137.0,
+   "chg_pct": -0.17,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 29, vs Mon settle (page rounds to whole points)"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 50852.0,
+   "chg_pct": 0.02,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 29, vs Mon settle (page rounds to whole points)"
+  },
+  {
+   "symbol": "RTY",
+   "name": "Russell 2000 futures (Mar)",
+   "last": 2711.0,
+   "chg_pct": -0.02,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.regardsofwallstreet.com/premarket",
+   "as_of": "10:01am ET Dec 29, vs Mon settle (page rounds to whole points)"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude",
+   "last": 80.24,
+   "chg_pct": 0.44,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "as_of": "early trading Dec 29 (page updated 9:36am ET), vs Mon close"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude",
+   "last": 90.37,
+   "chg_pct": 0.25,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "NG",
+   "name": "Natural Gas",
+   "last": 2.78,
+   "chg_pct": 0.29,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/natural-gas",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "RB",
+   "name": "RBOB Gasoline",
+   "last": 2.45,
+   "chg_pct": 1.56,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "HO",
+   "name": "Heating Oil",
+   "last": 3.16,
+   "chg_pct": 0.11,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold",
+   "last": 3592.5,
+   "chg_pct": -0.29,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "as_of": "early trading Dec 29 (page updated 9:36am ET), vs Mon close"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver (spot)",
+   "last": 42.0,
+   "chg_pct": 0.32,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/silver",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "HG",
+   "name": "Copper",
+   "last": 5.43,
+   "chg_pct": 0.57,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/silver",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "PL",
+   "name": "Platinum",
+   "last": 1400.3,
+   "chg_pct": 2.44,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/silver",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 106.44,
+   "chg_pct": 0.03,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/united-states/currency",
+   "as_of": "Dec 29 intraday (Trading Economics)"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 15.54,
+   "chg_pct": 0.71,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "as_of": "early trading Dec 29 (page updated 9:36am ET), vs Mon close"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 48316.0,
+   "chg_pct": -1.32,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 48964.52,
+   "avg50": 54493.43,
+   "avg200": 68171.52,
+   "day_high": 49240,
+   "day_low": 48067.21,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": -0.53
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1549.04,
+   "chg_pct": -1.52,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 1572.88,
+   "avg50": 1613.72,
+   "avg200": 2033.6,
+   "day_high": 1585.5,
+   "day_low": 1540.72,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": 0.58
+  }
+ ],
+ "bitcoin": {
+  "price": 48316.0,
+  "chg_pct": -1.32,
+  "prev_close": 48964.52,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 54493.43,
+  "avg200": 68171.52,
+  "day_low": 48067.21,
+  "day_high": 49240,
+  "move_7d_pct": 0.71,
+  "base_7d": "2026-12-22",
+  "move_30d_pct": -19.39,
+  "base_30d": "2026-11-29",
+  "move_90d_pct": -42.18,
+  "base_90d": "2026-09-30",
+  "quote_time": "2026-12-29T15:04:19Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-28",
+  "sp500": {
+   "close": 7418.97,
+   "chg_pct": -0.16
+  },
+  "dow": {
+   "close": 50481.92,
+   "chg_pct": -0.11
+  },
+  "nasdaq_composite": {
+   "close": 25090.63,
+   "chg_pct": -0.38
+  },
+  "russell2000": {
+   "close": 2692.19,
+   "chg_pct": -0.34
+  },
+  "source": "https://investrade.com/morning-preview-december-29-2026/"
+ },
+ "intraday_cash_indices": {
+  "as_of": "early trading Dec 29 (page updated 9:36am ET), vs Mon close",
+  "sp500": {
+   "last": 7414.59,
+   "chg_pct": -0.06
+  },
+  "dow": {
+   "last": 50556.43,
+   "chg_pct": 0.15
+  },
+  "nasdaq_composite": {
+   "last": 25067.87,
+   "chg_pct": -0.09
+  },
+  "russell2000": {
+   "last": 2694.37,
+   "chg_pct": 0.08
+  },
+  "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+ },
+ "unavailable": [
+  "ZB",
+  "ZN",
+  "ZF",
+  "ZT",
+  "PA",
+  "ZM",
+  "CC",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-28",
+  "ust2y": 4.85,
+  "ust10y": 5.04,
+  "ust30y": 5.44,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "ust10y_intraday": 5.06,
+  "fhfa_hpi_oct_mom_pct": -0.6,
+  "case_shiller_20city_oct_yoy_pct": 2.4,
+  "note": "8am MT Tue Dec 29. FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study on Dec 18, 21, 22, 23, 24 or 28. NG, RB, HO, HG and PL now use dated Trading Economics quotes. Bitcoin ETF flow for Dec 28 differs by source (147.8M Farside vs 69.7M SoSoValue). Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "yh": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "row": "https://www.regardsofwallstreet.com/premarket",
+   "dx": "https://tradingeconomics.com/united-states/currency",
+   "bz": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "si": "https://tradingeconomics.com/commodity/silver",
+   "ng": "https://tradingeconomics.com/commodity/natural-gas",
+   "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+   "inv": "https://investrade.com/morning-preview-december-29-2026/",
+   "fhfa": "https://news.ssbcrack.com/us-home-prices-fall-0-6-percent-october-2026-fhfa/",
+   "cs": "https://trendandticker.com/news/markets/real-estate/2026-12-29/case-shiller-home-prices-october-1-9-percent-seattle",
+   "flow": "https://coinpaper.com/41515/bitcoin-etf-inflows-hit-449-million-in-three-days-but-btc-price-stalls",
+   "flow2": "https://coinpedia.org/price-analysis/bitcoin-price-eyes-50000-breakout-as-371-million-in-etf-inflows-revive-bullish-hopes/",
+   "fin": "https://finscans.com/news/2026/12/29/bitcoin-etfs-log-449m-inflows-as-btc-price-recovers-to-48789"
+  }
+ }
+}
