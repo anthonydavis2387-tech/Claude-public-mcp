@@ -1,0 +1,60 @@
+{
+  "push_headlines": [
+    "The US defended its Cuba strike at the UN Security Council; Cuba has cut ties but set no public deadline for US diplomats to leave.",
+    "Another projectile exploded near a tanker, this time south of Iraq, yet Brent crude settled at $89.37 (-0.87%).",
+    "Asia rebounded: the Kospi +1.93%, the Nikkei 225 +1.35% and the Hang Seng +0.58%."
+  ],
+  "on_notice": [
+    "Fed minutes on Wednesday: they cover the December 8-9 meeting, when the Fed raised rates and left the door open to more increases in 2027.",
+    "The US chip export law takes effect Friday, January 1, without President Trump's signature, and Beijing has promised \"resolute countermeasures\" if it is implemented.",
+    "Cuba: President Trump has said there could be more strikes. Seoul holds its last trading day of 2026 on Wednesday, and thin holiday trading can exaggerate price swings."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Asian markets rebounded, with Seoul recovering most of Monday's chip-led loss.",
+      "detail": "The Kospi +1.93% to 5,238.44. The Nikkei 225 +1.35% to 60,755.81, its close back above 60,000. Chip shares led: SK Hynix +2.03% and Samsung Electronics +1.34%. That came before a weak US session for chipmakers on Tuesday, which could test the rebound tonight. Wednesday is Seoul's final trading day of 2026.",
+      "sources": [
+        {"name": "TradingKey", "url": "https://www.tradingkey.com/analysis/stocks/more/262363790-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-tradingkey"},
+        {"name": "AP via CT Post", "url": "https://www.ctpost.com/news/world/article/asian-shares-advance-despite-losses-in-u-s-22600757.php"}
+      ]
+    },
+    "china": {
+      "headline": "Chinese markets edged higher while Beijing's answer to the US chip law remained a threat, not an action.",
+      "detail": "The Hang Seng +0.58% and the Shanghai Composite +0.25%. Foreign Ministry spokesperson Mao Ning said Monday that China would take \"resolute countermeasures\" if the law is implemented. It takes effect January 1. Reuters has reported that Beijing is weighing broader rare earth export curbs; we found no report that any have been announced.",
+      "sources": [
+        {"name": "SquawkNews", "url": "https://squawknews.com/news/1169389-asian-markets-close-higher-nikkei-225-1-35-hang-seng-0-58-shanghai-composite-0-25-kosp"},
+        {"name": "BigGo Finance", "url": "https://finance.biggo.com/news/dbfb18e1-1228-4e5b-a50d-f604747bd679"},
+        {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"},
+        {"name": "Mining.com / Reuters", "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"}
+      ]
+    },
+    "europe": {
+      "headline": "European shares closed mostly higher in thin holiday trading, with Italy in front and France slightly lower.",
+      "detail": "The DAX +0.22%, the FTSE MIB +0.36% and the CAC 40 -0.06%. London returned from its holiday with the FTSE 100 +0.07%. Government bond yields mostly moved up, with Germany's 10-year at 3.287% and the UK's at 5.078%.",
+      "sources": [
+        {"name": "investingLive", "url": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/"}
+      ]
+    },
+    "latam": {
+      "headline": "Washington and Havana clashed at the UN over Monday's strike; Brazil's stocks rose while Mexico's slipped.",
+      "detail": "US Ambassador Mike Waltz defended the strike at the Security Council. Cuba has announced it is severing diplomatic ties, but diplomats from both countries were still at work more than 24 hours later. The Ibovespa +0.74% to about 168,225, and Mexico's IPC -0.29% to 70,835.82, ending a four-session winning streak. The dollar ended near 5.67 reais and 19.90 pesos.",
+      "sources": [
+        {"name": "NBC News", "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"},
+        {"name": "ABC News", "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"},
+        {"name": "Brasil em Folhas", "url": "https://brasilemfolhas.com.br/2026/12/ibovespa-sobe-0-74-com-alta-de-petrobras-e-varejo/"},
+        {"name": "Bem Paraná", "url": "https://www.bemparana.com.br/noticias/economia/dolar-fecha-em-leve-queda-em-dia-de-cautela-e-baixa-liquidez-bolsa-sobe/"},
+        {"name": "El CEO", "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-29-de-diciembre-de-2026-cierre/"},
+        {"name": "Milenio", "url": "https://www.milenio.com/negocios/cierre-del-dolar-cotizacion-peso-mexicano-hoy-29-diciembre-2026"}
+      ]
+    },
+    "mideast": {
+      "headline": "Tanker attacks spread to waters off Iraq, but oil gave up an early gain and settled lower.",
+      "detail": "A projectile exploded near a tanker about 42 nautical miles south of Al Faw, Iraq, on Tuesday, a day after a tanker was struck off Khasab, Oman. Brent crude settled at $89.37 (-0.87%) and WTI crude at $78.93 (-1.20%), both February contracts. Crude flows from the region stayed robust and the dollar strengthened. Iran still says it will not negotiate unless sanctions are lifted and the US naval blockade of its ports ends.",
+      "sources": [
+        {"name": "Baird Maritime", "url": "https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices"},
+        {"name": "The Circuitry", "url": "https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t"},
+        {"name": "Forbes Middle East", "url": "https://forbesmiddleeast.com/industry/energy/brent-falls-below-90-as-dollar-firms-despite-hormuz-tanker-attacks"}
+      ]
+    }
+  }
+}
