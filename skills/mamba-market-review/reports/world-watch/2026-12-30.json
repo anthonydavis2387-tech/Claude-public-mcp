@@ -1,0 +1,108 @@
+{
+  "push_headlines": [
+    "Fed minutes: almost all officials see more rate hikes ahead, and a couple saw merit in a half-point move in December.",
+    "Brent crude settled at $87.03 (-2.62%) after a large US stockpile build, despite more reported tanker blasts near Hormuz.",
+    "President Trump says talks with Cuba are going extremely well; Havana denies any talks."
+  ],
+  "on_notice": [
+    "The US chip export law takes effect within days: CBS News says Friday, January 1, and Bloomberg says January 2. Bloomberg reports Beijing is likely to start with small steps and hold bigger ones back.",
+    "Oil: a published report says President Trump is still considering resuming major combat operations against Iran within weeks.",
+    "Thin trading: Tokyo, Seoul and Sao Paulo have finished trading for 2026, and light holiday volume can exaggerate price swings."
+  ],
+  "regions": {
+    "asia": {
+      "headline": "Tokyo ended 2026 with a gain, while Seoul gave back more than half of Tuesday's rebound.",
+      "detail": "The Nikkei 225 +0.50% to 61,060.46 and Taiwan's Taiex +0.78% to 39,075.91. The Kospi -1.16% to 5,177.80, with chipmakers leading the decline. It was the last session of the year in both Tokyo and Seoul, and both markets gained more than 20% in 2026.",
+      "sources": [
+        {
+          "name": "Edge Consultancy",
+          "url": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      ]
+    },
+    "china": {
+      "headline": "Hong Kong led Asia higher as reports pointed to a measured first response from Beijing on the chip law.",
+      "detail": "The Hang Seng +1.01% to 22,723.81 and the Shanghai Composite +0.59% to 3,583.57. Bloomberg, citing Chinese government advisers, reports that Beijing is likely to begin with limited retaliation when the US chip curbs start and keep tougher measures in reserve. Milder options include changes to US farm purchases, steps against US medicines and limits on materials such as yttrium, a rare earth.",
+      "sources": [
+        {
+          "name": "Edge Consultancy",
+          "url": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/china-retaliation-us-chip-law-early-warning-taiwan"
+        },
+        {
+          "name": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/export-controls-modernization-act-ai-chips-china"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "European shares closed slightly higher in thin trading, before the Fed minutes came out.",
+      "detail": "The DAX +0.35% to 26,585.07 in a shortened session, Frankfurt's last of 2026. The CAC 40 +0.11% to 8,405.02 and the FTSE 100 +0.03% to 10,948.64. Europe closed before the minutes were released, so it has not yet traded on them.",
+      "sources": [
+        {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1174097-european-markets-close-higher-euro-stoxx-50-0-23-dax-0-35-cac-40-0-11-ftse-100-0-03"
+        },
+        {
+          "name": "MLQ",
+          "url": "https://mlq.ai/news/european-stocks-edge-up-in-daxs-short-final-session-kering-falls-28/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      ]
+    },
+    "latam": {
+      "headline": "Washington and Havana gave opposite accounts of whether they are talking; stocks in Brazil and Mexico slipped.",
+      "detail": "President Trump said Secretary of State Marco Rubio is holding \"extremely good talks\" with Cuba, but Havana denies any negotiations. The Ibovespa -0.07% to about 168,100 in its last session of 2026, for a yearly gain of 4.33%. Mexico's IPC -0.13% to 70,706.54. The dollar strengthened to about 5.73 reais.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+        },
+        {
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/trump-rubio-talks-cuba-after-havana-port-strikes-603705"
+        },
+        {
+          "name": "Cruzeiro FM",
+          "url": "https://www.cruzeirofm.com.br/2026/12/30/economia/ibovespa-fecha-2026-com-alta-de-433-enquanto-dolar-acumula-valorizacao-de-437/"
+        },
+        {
+          "name": "NC News",
+          "url": "https://ncnews.com.br/2026/12/30/dolar-ibovespa-fechamento-2026/"
+        },
+        {
+          "name": "El CEO",
+          "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-30-de-diciembre-de-2026-cierre/"
+        }
+      ]
+    },
+    "mideast": {
+      "headline": "Oil dropped on rising US stockpiles even as more tanker attacks were reported.",
+      "detail": "Brent crude settled at $87.03 (-2.62%) and WTI crude at $76.36 (-3.26%), both February contracts. US crude stockpiles grew by almost 5 million barrels, the largest weekly build since early August. Iran's state-run news agency reported explosions on two more tankers near Hormuz, and a ship was reported struck off Saudi Arabia's Red Sea coast. Iranian Foreign Minister Abbas Araghchi said there is \"no serious negotiating track\" with the US.",
+      "sources": [
+        {
+          "name": "The Circuitry",
+          "url": "https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-traders-weigh-022749184.html"
+        }
+      ]
+    }
+  }
+}
