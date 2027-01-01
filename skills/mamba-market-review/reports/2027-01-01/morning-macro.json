@@ -1,0 +1,334 @@
+{
+ "date": "2027-01-01",
+ "session": "morning-macro",
+ "generated_at": "2027-01-01T15:05:31Z",
+ "futures": [
+  {
+   "symbol": "ES",
+   "name": "S&P 500 futures (Mar)",
+   "last": 7306.0,
+   "chg_pct": -1.16,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle (also Regards of Wall Street)"
+  },
+  {
+   "symbol": "NQ",
+   "name": "Nasdaq 100 futures (Mar)",
+   "last": 27471.0,
+   "chg_pct": -1.25,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle (also Regards of Wall Street)"
+  },
+  {
+   "symbol": "YM",
+   "name": "Mini Dow futures (Mar)",
+   "last": 49730.0,
+   "chg_pct": -1.16,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle (also Regards of Wall Street)"
+  },
+  {
+   "symbol": "RTY",
+   "name": "Russell 2000 futures (Mar)",
+   "last": 2629.3,
+   "chg_pct": -1.28,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle (also Regards of Wall Street)"
+  },
+  {
+   "symbol": "ZB",
+   "name": "30Y T-Bond (Mar)",
+   "last": 103.38,
+   "chg_pct": -1.81,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "ZN",
+   "name": "10Y T-Note (Mar)",
+   "last": 104.8,
+   "chg_pct": -0.96,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "ZT",
+   "name": "2Y T-Note (Mar)",
+   "last": 101.5,
+   "chg_pct": -0.29,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "CL",
+   "name": "WTI Crude (Feb)",
+   "last": 80.87,
+   "chg_pct": 5.91,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "BZ",
+   "name": "Brent Crude (Mar)",
+   "last": 90.33,
+   "chg_pct": 7.13,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "NG",
+   "name": "Natural Gas (Feb)",
+   "last": 2.7,
+   "chg_pct": -1.86,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "RB",
+   "name": "RBOB Gasoline (Feb)",
+   "last": 2.51,
+   "chg_pct": 3.97,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "HO",
+   "name": "Heating Oil (Feb)",
+   "last": 3.15,
+   "chg_pct": 4.79,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/natural-gas",
+   "as_of": "Thu Dec 31 settle 3.1484"
+  },
+  {
+   "symbol": "GC",
+   "name": "Gold (Feb)",
+   "last": 3596.7,
+   "chg_pct": 1.79,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://edgeconsultancykw.com/gold-update-31-december-2026/",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "SI",
+   "name": "Silver (Mar, 42.736)",
+   "last": 42.74,
+   "chg_pct": 5.34,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://edgeconsultancykw.com/gold-update-31-december-2026/",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "HG",
+   "name": "Copper (Mar, 6.0310)",
+   "last": 6.03,
+   "chg_pct": 10.06,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "PL",
+   "name": "Platinum",
+   "last": 1456.9,
+   "chg_pct": 6.34,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://tradingeconomics.com/commodity/silver",
+   "as_of": "Thu Dec 31 settle"
+  },
+  {
+   "symbol": "PA",
+   "name": "Palladium (Mar)",
+   "last": 951.5,
+   "chg_pct": 6.61,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "ZM",
+   "name": "Soybean Meal",
+   "last": 342.2,
+   "chg_pct": -0.15,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "CC",
+   "name": "Cocoa (May)",
+   "last": 5222.0,
+   "chg_pct": 0.15,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://finance.yahoo.com/markets/commodities/",
+   "as_of": "Thu Dec 31 last price, vs Wed settle"
+  },
+  {
+   "symbol": "DX",
+   "name": "US Dollar Index",
+   "last": 107.45,
+   "chg_pct": 0.42,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "symbol": "VIX",
+   "name": "CBOE Volatility Index",
+   "last": 17.69,
+   "chg_pct": 5.17,
+   "trend_flag": null,
+   "source": "websearch",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+   "as_of": "Thu Dec 31 close"
+  },
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin USD",
+   "last": 48967.14,
+   "chg_pct": -0.71,
+   "trend_flag": "red",
+   "source": "coinbase",
+   "prev_last": 49315.76,
+   "avg50": 53520.48,
+   "avg200": 68015.73,
+   "day_high": 49596.25,
+   "day_low": 48629.27,
+   "year_high": 97963.62,
+   "year_low": 40787.96,
+   "since_prev_morning_pct": -3.36
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum USD",
+   "last": 1610.85,
+   "chg_pct": 0.84,
+   "trend_flag": null,
+   "source": "coinbase",
+   "prev_last": 1597.38,
+   "avg50": 1595.21,
+   "avg200": 2032.47,
+   "day_high": 1625.03,
+   "day_low": 1583.56,
+   "year_high": 3405.03,
+   "year_low": 1240.75,
+   "since_prev_morning_pct": -1.41
+  }
+ ],
+ "bitcoin": {
+  "price": 48967.14,
+  "chg_pct": -0.71,
+  "prev_close": 49315.76,
+  "year_high": 97963.62,
+  "year_low": 40787.96,
+  "avg50": 53520.48,
+  "avg200": 68015.73,
+  "day_low": 48629.27,
+  "day_high": 49596.25,
+  "move_7d_pct": -1.82,
+  "base_7d": "2026-12-25",
+  "move_30d_pct": -16.8,
+  "base_30d": "2026-12-02",
+  "move_90d_pct": -42.22,
+  "base_90d": "2026-10-03",
+  "quote_time": "2027-01-01T15:05:31Z",
+  "source": "coinbase"
+ },
+ "prior_close_cash_indices": {
+  "date": "2026-12-31",
+  "sp500": {
+   "close": 7265.61,
+   "chg_pct": -0.9,
+   "year_pct": 6.14
+  },
+  "dow": {
+   "close": 49520.78,
+   "chg_pct": -0.88,
+   "year_pct": 3.03
+  },
+  "nasdaq_composite": {
+   "close": 24493.17,
+   "chg_pct": -0.96,
+   "year_pct": 5.38
+  },
+  "russell2000": {
+   "close": 2621.44,
+   "chg_pct": -0.9,
+   "year_pct": 5.62
+  },
+  "source": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+ },
+ "unavailable": [
+  "ZF",
+  "VX",
+  "SR3",
+  "ZC",
+  "ZS",
+  "ZW",
+  "ZL",
+  "KC",
+  "LE",
+  "SB",
+  "CT",
+  "6E",
+  "6J",
+  "6B",
+  "6A",
+  "6C",
+  "6S",
+  "6N"
+ ],
+ "macro": {
+  "treasury_print_date": "2026-12-31",
+  "ust2y": 4.98,
+  "ust10y": 5.21,
+  "ust30y": 5.59,
+  "treasury_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+  "note": "8am MT Fri Jan 1, 2027 (New Year's Day; US markets closed, reopen Mon Jan 4). Futures are Thursday Dec 31 settlements or last prices, not live. FMP still returns 'Bandwidth Limit Reach' (HTTP 429); no 2pm full study since Dec 17. ZF had a price (103.53) but no change, so it is left out. Watchlist sync: dashboard (v20) and Analyzer (v4) identical; no write needed.",
+  "sources": {
+   "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+   "ceo": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+   "stocktitan": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+   "yahoo_futures": "https://finance.yahoo.com/markets/commodities/",
+   "row": "https://www.regardsofwallstreet.com/premarket",
+   "gold": "https://edgeconsultancykw.com/gold-update-31-december-2026/",
+   "commodities": "https://edgeconsultancykw.com/annual-commodities-summary-2026/",
+   "dx": "https://www.riotimesonline.com/gold-silver-precious-metals-thursday-december-31-2026/",
+   "iran": "https://www.irishtimes.com/world/us/2027/01/01/trump-say-nothing-imminent-on-iran-amid-worries-of-new-strikes/",
+   "chips": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html",
+   "fed": "https://finance.yahoo.com/economy/policy/articles/fed-signals-more-rate-hikes-100000532.html",
+   "flows": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales"
+  }
+ }
+}
